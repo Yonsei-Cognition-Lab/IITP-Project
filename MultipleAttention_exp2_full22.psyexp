@@ -1,0 +1,1101 @@
+﻿<?xml version="1.0" ?>
+<PsychoPy2experiment encoding="utf-8" version="2024.2.4">
+  <Settings>
+    <Param val="3" valType="str" updates="None" name="Audio latency priority"/>
+    <Param val="ptb" valType="str" updates="None" name="Audio lib"/>
+    <Param val="" valType="str" updates="None" name="Completed URL"/>
+    <Param val="auto" valType="str" updates="None" name="Data file delimiter"/>
+    <Param val="u'data/%s_%s_%s' % (expInfo['ID'], expName, expInfo['date'])" valType="code" updates="None" name="Data filename"/>
+    <Param val="True" valType="bool" updates="None" name="Enable Escape"/>
+    <Param val="" valType="str" updates="None" name="End Message"/>
+    <Param val="{'ID': '', 'Sex': '', 'Age': ''}" valType="code" updates="None" name="Experiment info"/>
+    <Param val="True" valType="bool" updates="None" name="Force stereo"/>
+    <Param val="True" valType="bool" updates="None" name="Full-screen window"/>
+    <Param val="" valType="str" updates="None" name="HTML path"/>
+    <Param val="" valType="str" updates="None" name="Incomplete URL"/>
+    <Param val="testMonitor" valType="str" updates="None" name="Monitor"/>
+    <Param val="[]" valType="list" updates="None" name="Resources"/>
+    <Param val="False" valType="bool" updates="None" name="Save csv file"/>
+    <Param val="True" valType="bool" updates="None" name="Save excel file"/>
+    <Param val="False" valType="bool" updates="None" name="Save hdf5 file"/>
+    <Param val="True" valType="bool" updates="None" name="Save log file"/>
+    <Param val="True" valType="bool" updates="None" name="Save psydat file"/>
+    <Param val="True" valType="bool" updates="None" name="Save wide csv file"/>
+    <Param val="1" valType="num" updates="None" name="Screen"/>
+    <Param val="True" valType="bool" updates="None" name="Show info dlg"/>
+    <Param val="False" valType="bool" updates="None" name="Show mouse"/>
+    <Param val="deg" valType="str" updates="None" name="Units"/>
+    <Param val="" valType="str" updates="None" name="Use version"/>
+    <Param val="[2240, 1260]" valType="list" updates="None" name="Window size (pixels)"/>
+    <Param val="none" valType="str" updates="None" name="backgroundFit"/>
+    <Param val="" valType="str" updates="None" name="backgroundImg"/>
+    <Param val="avg" valType="str" updates="None" name="blendMode"/>
+    <Param val="float" valType="str" updates="None" name="clockFormat"/>
+    <Param val="{'thisRow.t': 'priority.CRITICAL', 'expName': 'priority.LOW'}" valType="dict" updates="None" name="colPriority"/>
+    <Param val="0.0000, 0.0000, 0.0000" valType="color" updates="None" name="color"/>
+    <Param val="rgb" valType="str" updates="None" name="colorSpace"/>
+    <Param val="warning" valType="code" updates="None" name="consoleLoggingLevel"/>
+    <Param val="default" valType="str" updates="None" name="ecSampleRate"/>
+    <Param val="100.1.1.1" valType="str" updates="None" name="elAddress"/>
+    <Param val="FILTER_LEVEL_2" valType="str" updates="None" name="elDataFiltering"/>
+    <Param val="FILTER_LEVEL_OFF" valType="str" updates="None" name="elLiveFiltering"/>
+    <Param val="EYELINK 1000 DESKTOP" valType="str" updates="None" name="elModel"/>
+    <Param val="ELLIPSE_FIT" valType="str" updates="None" name="elPupilAlgorithm"/>
+    <Param val="PUPIL_AREA" valType="str" updates="None" name="elPupilMeasure"/>
+    <Param val="1000" valType="num" updates="None" name="elSampleRate"/>
+    <Param val="False" valType="bool" updates="None" name="elSimMode"/>
+    <Param val="RIGHT_EYE" valType="str" updates="None" name="elTrackEyes"/>
+    <Param val="PUPIL_CR_TRACKING" valType="str" updates="None" name="elTrackingMode"/>
+    <Param val="MultipleAtt" valType="str" updates="None" name="expName"/>
+    <Param val="on Sync" valType="str" updates="None" name="exportHTML"/>
+    <Param val="None" valType="str" updates="None" name="eyetracker"/>
+    <Param val="" valType="code" updates="None" name="frameRate"/>
+    <Param val="Attempting to measure frame rate of screen, please wait..." valType="str" updates="None" name="frameRateMsg"/>
+    <Param val="127.0.0.1" valType="str" updates="None" name="gpAddress"/>
+    <Param val="4242" valType="num" updates="None" name="gpPort"/>
+    <Param val="ioHub" valType="str" updates="None" name="keyboardBackend"/>
+    <Param val="warning" valType="code" updates="None" name="logging level"/>
+    <Param val="True" valType="bool" updates="None" name="measureFrameRate"/>
+    <Param val="('MIDDLE_BUTTON',)" valType="list" updates="None" name="mgBlink"/>
+    <Param val="CONTINUOUS" valType="str" updates="None" name="mgMove"/>
+    <Param val="0.5" valType="num" updates="None" name="mgSaccade"/>
+    <Param val="neon.local" valType="str" updates="None" name="plCompanionAddress"/>
+    <Param val="scene_camera.json" valType="file" updates="None" name="plCompanionCameraCalibration"/>
+    <Param val="8080" valType="num" updates="None" name="plCompanionPort"/>
+    <Param val="True" valType="bool" updates="None" name="plCompanionRecordingEnabled"/>
+    <Param val="0.6" valType="num" updates="None" name="plConfidenceThreshold"/>
+    <Param val="True" valType="bool" updates="None" name="plPupilCaptureRecordingEnabled"/>
+    <Param val="" valType="str" updates="None" name="plPupilCaptureRecordingLocation"/>
+    <Param val="127.0.0.1" valType="str" updates="None" name="plPupilRemoteAddress"/>
+    <Param val="50020" valType="num" updates="None" name="plPupilRemotePort"/>
+    <Param val="1000" valType="num" updates="None" name="plPupilRemoteTimeoutMs"/>
+    <Param val="False" valType="bool" updates="None" name="plPupillometryOnly"/>
+    <Param val="psychopy_iohub_surface" valType="str" updates="None" name="plSurfaceName"/>
+    <Param val="0" valType="code" updates="None" name="runMode"/>
+    <Param val="False" valType="bool" updates="None" name="rush"/>
+    <Param val="time" valType="str" updates="None" name="sortColumns"/>
+    <Param val="" valType="str" updates="None" name="tbLicenseFile"/>
+    <Param val="" valType="str" updates="None" name="tbModel"/>
+    <Param val="60" valType="num" updates="None" name="tbSampleRate"/>
+    <Param val="" valType="str" updates="None" name="tbSerialNo"/>
+    <Param val="pyglet" valType="str" updates="None" name="winBackend"/>
+  </Settings>
+  <Routines>
+    <Routine name="Hello">
+      <RoutineSettingsComponent name="Hello" plugin="None">
+        <Param val="none" valType="str" updates="None" name="backgroundFit"/>
+        <Param val="" valType="str" updates="None" name="backgroundImg"/>
+        <Param val="$[0,0,0]" valType="color" updates="None" name="color"/>
+        <Param val="rgb" valType="str" updates="None" name="colorSpace"/>
+        <Param val="" valType="str" updates="constant" name="desc"/>
+        <Param val="False" valType="bool" updates="None" name="disabled"/>
+        <Param val="" valType="code" updates="None" name="durationEstim"/>
+        <Param val="False" valType="code" updates="None" name="forceNonSlip"/>
+        <Param val="Hello" valType="code" updates="None" name="name"/>
+        <Param val="True" valType="bool" updates="None" name="saveStartStop"/>
+        <Param val="" valType="code" updates="constant" name="skipIf"/>
+        <Param val="duration (s)" valType="str" updates="None" name="stopType"/>
+        <Param val="" valType="code" updates="constant" name="stopVal"/>
+        <Param val="False" valType="bool" updates="None" name="useWindowParams"/>
+      </RoutineSettingsComponent>
+      <TextComponent name="text_open" plugin="None">
+        <Param val="black" valType="color" updates="constant" name="color"/>
+        <Param val="rgb" valType="str" updates="constant" name="colorSpace"/>
+        <Param val="1" valType="num" updates="constant" name="contrast"/>
+        <Param val="False" valType="bool" updates="None" name="disabled"/>
+        <Param val="False" valType="code" updates="constant" name="draggable"/>
+        <Param val="" valType="code" updates="None" name="durationEstim"/>
+        <Param val="None" valType="str" updates="constant" name="flip"/>
+        <Param val="Nanum Gothic" valType="str" updates="constant" name="font"/>
+        <Param val="LTR" valType="str" updates="None" name="languageStyle"/>
+        <Param val="0.8" valType="num" updates="constant" name="letterHeight"/>
+        <Param val="text_open" valType="code" updates="None" name="name"/>
+        <Param val="" valType="num" updates="constant" name="opacity"/>
+        <Param val="0" valType="num" updates="constant" name="ori"/>
+        <Param val="(0, 0)" valType="list" updates="constant" name="pos"/>
+        <Param val="False" valType="bool" updates="None" name="saveStartStop"/>
+        <Param val="" valType="code" updates="None" name="startEstim"/>
+        <Param val="time (s)" valType="str" updates="None" name="startType"/>
+        <Param val="0.0" valType="code" updates="None" name="startVal"/>
+        <Param val="duration (s)" valType="str" updates="None" name="stopType"/>
+        <Param val="" valType="code" updates="constant" name="stopVal"/>
+        <Param val="True" valType="bool" updates="None" name="syncScreenRefresh"/>
+        <Param val="화면에 나타나는 네 개의 도형을 외우신 후&amp;#10;마지막에 제시되는 도형이 있었으면 'S', 없었으면 'K'를&amp;#10;최대한 빠르고 정확하게 눌러주세요.&amp;#10;&amp;#10;스페이스바를 누르시면 본 시행이 시작됩니다.&amp;#10;총 6개의 블록입니다." valType="str" updates="constant" name="text"/>
+        <Param val="from exp settings" valType="str" updates="None" name="units"/>
+        <Param val="" valType="code" updates="None" name="validator"/>
+        <Param val="150" valType="num" updates="constant" name="wrapWidth"/>
+      </TextComponent>
+      <KeyboardComponent name="key_open" plugin="None">
+        <Param val="'space'" valType="list" updates="constant" name="allowedKeys"/>
+        <Param val="" valType="str" updates="constant" name="correctAns"/>
+        <Param val="" valType="str" updates="None" name="deviceLabel"/>
+        <Param val="False" valType="bool" updates="None" name="disabled"/>
+        <Param val="True" valType="bool" updates="constant" name="discard previous"/>
+        <Param val="" valType="code" updates="None" name="durationEstim"/>
+        <Param val="True" valType="bool" updates="constant" name="forceEndRoutine"/>
+        <Param val="key_open" valType="code" updates="None" name="name"/>
+        <Param val="press" valType="str" updates="constant" name="registerOn"/>
+        <Param val="False" valType="bool" updates="None" name="saveStartStop"/>
+        <Param val="" valType="code" updates="None" name="startEstim"/>
+        <Param val="time (s)" valType="str" updates="None" name="startType"/>
+        <Param val="0.0" valType="code" updates="None" name="startVal"/>
+        <Param val="duration (s)" valType="str" updates="None" name="stopType"/>
+        <Param val="" valType="code" updates="constant" name="stopVal"/>
+        <Param val="first key" valType="str" updates="constant" name="store"/>
+        <Param val="False" valType="bool" updates="constant" name="storeCorrect"/>
+        <Param val="True" valType="bool" updates="constant" name="syncScreenRefresh"/>
+      </KeyboardComponent>
+    </Routine>
+    <Routine name="Main_MemoryArray">
+      <RoutineSettingsComponent name="Main_MemoryArray" plugin="None">
+        <Param val="none" valType="str" updates="None" name="backgroundFit"/>
+        <Param val="" valType="str" updates="None" name="backgroundImg"/>
+        <Param val="$[0,0,0]" valType="color" updates="None" name="color"/>
+        <Param val="rgb" valType="str" updates="None" name="colorSpace"/>
+        <Param val="" valType="str" updates="constant" name="desc"/>
+        <Param val="False" valType="bool" updates="None" name="disabled"/>
+        <Param val="" valType="code" updates="None" name="durationEstim"/>
+        <Param val="False" valType="code" updates="None" name="forceNonSlip"/>
+        <Param val="Main_MemoryArray" valType="code" updates="None" name="name"/>
+        <Param val="True" valType="bool" updates="None" name="saveStartStop"/>
+        <Param val="" valType="code" updates="constant" name="skipIf"/>
+        <Param val="duration (s)" valType="str" updates="None" name="stopType"/>
+        <Param val="" valType="code" updates="constant" name="stopVal"/>
+        <Param val="False" valType="bool" updates="None" name="useWindowParams"/>
+      </RoutineSettingsComponent>
+      <CodeComponent name="MainCode1" plugin="None">
+        <Param val="" valType="extendedCode" updates="constant" name="Before Experiment"/>
+        <Param val="" valType="extendedCode" updates="constant" name="Before JS Experiment"/>
+        <Param val="" valType="extendedCode" updates="constant" name="Begin Experiment"/>
+        <Param val="" valType="extendedCode" updates="constant" name="Begin JS Experiment"/>
+        <Param val="import * as random from 'random';&amp;#10;color_list = [&quot;stimuli/yellow/&quot;, &quot;stimuli/red/&quot;, &quot;stimuli/green/&quot;, &quot;stimuli/fuchsia/&quot;, &quot;stimuli/cyan/&quot;];&amp;#10;shape_list = [&quot;a.png&quot;, &quot;b.png&quot;, &quot;c.png&quot;, &quot;d.png&quot;, &quot;e.png&quot;];&amp;#10;loc_list = [[(- 2.5), 2.5], [2.5, 2.5], [(- 2.5), (- 2.5)], [2.5, (- 2.5)]];&amp;#10;rcolor = Math.random.sample(color_list, 5);&amp;#10;rshape = Math.random.sample(shape_list, 5);&amp;#10;if ((CueType === &quot;Unilateral&quot;)) {&amp;#10;    cuelocset = [[loc_list[0], loc_list[2]], [loc_list[1], loc_list[3]]];&amp;#10;    uncuelocset = [[loc_list[1], loc_list[3]], [loc_list[0], loc_list[2]]];&amp;#10;} else {&amp;#10;    if ((CueType === &quot;Bilateral&quot;)) {&amp;#10;        cuelocset = [[loc_list[0], loc_list[1]], [loc_list[2], loc_list[3]]];&amp;#10;        uncuelocset = [[loc_list[2], loc_list[3]], [loc_list[0], loc_list[1]]];&amp;#10;    } else {&amp;#10;        if ((CueType === &quot;Diagonal&quot;)) {&amp;#10;            cuelocset = [[loc_list[0], loc_list[3]], [loc_list[1], loc_list[2]]];&amp;#10;            uncuelocset = [[loc_list[1], loc_list[2]], [loc_list[0], loc_list[3]]];&amp;#10;        }&amp;#10;    }&amp;#10;}&amp;#10;stim1 = (rcolor[0] + rshape[0]);&amp;#10;stim2 = (rcolor[1] + rshape[1]);&amp;#10;stim3 = (rcolor[2] + rshape[2]);&amp;#10;stim4 = (rcolor[3] + rshape[3]);&amp;#10;set_idx = Math.random.randint(0, 1);&amp;#10;cueloclist = cuelocset[set_idx];&amp;#10;uncueloclist = uncuelocset[set_idx];&amp;#10;loc_idx = Math.random.randint(0, 1);&amp;#10;selected_idx = util.index(loc_list, testloc);&amp;#10;if (((TestLoc === &quot;cued&quot;) &amp;&amp; (ProbeType === &quot;DiffLocCued&quot;))) {&amp;#10;    testloc = cueloclist[loc_idx];&amp;#10;    otherloc = cueloclist[(1 - loc_idx)];&amp;#10;    selected_idx = util.index(loc_list, otherloc);&amp;#10;    teststim = (rcolor[selected_idx] + rshape[selected_idx]);&amp;#10;} else {&amp;#10;    if (((TestLoc === &quot;cued&quot;) &amp;&amp; (ProbeType === &quot;SameLocCued&quot;))) {&amp;#10;        testloc = cueloclist[loc_idx];&amp;#10;        selected_idx = util.index(loc_list, testloc);&amp;#10;        teststim = (rcolor[selected_idx] + rshape[selected_idx]);&amp;#10;    } else {&amp;#10;        if (((TestLoc === &quot;cued&quot;) &amp;&amp; (ProbeType === &quot;DiffLocUncued&quot;))) {&amp;#10;            testloc = cueloclist[loc_idx];&amp;#10;            otherloc = uncueloclist[loc_idx];&amp;#10;            selected_idx = util.index(loc_list, otherloc);&amp;#10;            teststim = (rcolor[selected_idx] + rshape[selected_idx]);&amp;#10;        } else {&amp;#10;            if (((TestLoc === &quot;cued&quot;) &amp;&amp; (ProbeType === &quot;SameLocCN&quot;))) {&amp;#10;                testloc = cueloclist[loc_idx];&amp;#10;                selected_idx = util.index(loc_list, testloc);&amp;#10;                teststimset = [[(rcolor[selected_idx] + rshape[4])], [(rcolor[4] + rshape[selected_idx])]];&amp;#10;                pick_idx = Math.random.randint(0, 1);&amp;#10;                teststim = teststimset[pick_idx];&amp;#10;            } else {&amp;#10;                if (((TestLoc === &quot;cued&quot;) &amp;&amp; (ProbeType === &quot;DiffLocCN&quot;))) {&amp;#10;                    testloc = cueloclist[loc_idx];&amp;#10;                    otherloc = cueloclist[(1 - loc_idx)];&amp;#10;                    selected_idx = util.index(loc_list, otherloc);&amp;#10;                    teststimset = [[(rcolor[selected_idx] + rshape[4])], [(rcolor[4] + rshape[selected_idx])]];&amp;#10;                    pick_idx = Math.random.randint(0, 1);&amp;#10;                    teststim = teststimset[pick_idx];&amp;#10;                } else {&amp;#10;                    if (((TestLoc === &quot;cued&quot;) &amp;&amp; (ProbeType === &quot;DiffLocUN&quot;))) {&amp;#10;                        testloc = cueloclist[loc_idx];&amp;#10;                        otherloc = uncueloclist[loc_idx];&amp;#10;                        selected_idx = util.index(loc_list, otherloc);&amp;#10;                        teststimset = [[(rcolor[selected_idx] + rshape[4])], [(rcolor[4] + rshape[selected_idx])]];&amp;#10;                        pick_idx = Math.random.randint(0, 1);&amp;#10;                        teststim = teststimset[pick_idx];&amp;#10;                    } else {&amp;#10;                        if (((TestLoc === &quot;cued&quot;) &amp;&amp; (ProbeType === &quot;NN&quot;))) {&amp;#10;                            testloc = cueloclist[loc_idx];&amp;#10;                            teststim = (rcolor[4] + rshape[4]);&amp;#10;                        } else {&amp;#10;                            if (((TestLoc === &quot;uncued&quot;) &amp;&amp; (ProbeType === &quot;DiffLocCued&quot;))) {&amp;#10;                                testloc = uncueloclist[loc_idx];&amp;#10;                                otherloc = cueloclist[loc_idx];&amp;#10;                                selected_idx = util.index(loc_list, otherloc);&amp;#10;                                teststim = (rcolor[selected_idx] + rshape[selected_idx]);&amp;#10;                            } else {&amp;#10;                                if (((TestLoc === &quot;uncued&quot;) &amp;&amp; (ProbeType === &quot;DiffLocUncued&quot;))) {&amp;#10;                                    testloc = uncueloclist[loc_idx];&amp;#10;                                    otherloc = uncueloclist[(1 - loc_idx)];&amp;#10;                                    selected_idx = util.index(loc_list, otherloc);&amp;#10;                                    teststim = (rcolor[selected_idx] + rshape[selected_idx]);&amp;#10;                                } else {&amp;#10;                                    if (((TestLoc === &quot;uncued&quot;) &amp;&amp; (ProbeType === &quot;SameLocUncued&quot;))) {&amp;#10;                                        testloc = uncueloclist[loc_idx];&amp;#10;                                        selected_idx = util.index(loc_list, testloc);&amp;#10;                                        teststim = (rcolor[selected_idx] + rshape[selected_idx]);&amp;#10;                                    } else {&amp;#10;                                        if (((TestLoc === &quot;uncued&quot;) &amp;&amp; (ProbeType === &quot;SameLocUN&quot;))) {&amp;#10;                                            testloc = uncueloclist[loc_idx];&amp;#10;                                            selected_idx = util.index(loc_list, testloc);&amp;#10;                                            teststimset = [[(rcolor[selected_idx] + rshape[4])], [(rcolor[4] + rshape[selected_idx])]];&amp;#10;                                            pick_idx = Math.random.randint(0, 1);&amp;#10;                                            teststim = teststimset[pick_idx];&amp;#10;                                        } else {&amp;#10;                                            if (((TestLoc === &quot;uncued&quot;) &amp;&amp; (ProbeType === &quot;DiffLocCN&quot;))) {&amp;#10;                                                testloc = uncueloclist[loc_idx];&amp;#10;                                                otherloc = cueloclist[loc_idx];&amp;#10;                                                selected_idx = util.index(loc_list, otherloc);&amp;#10;                                                teststimset = [[(rcolor[selected_idx] + rshape[4])], [(rcolor[4] + rshape[selected_idx])]];&amp;#10;                                                pick_idx = Math.random.randint(0, 1);&amp;#10;                                                teststim = teststimset[pick_idx];&amp;#10;                                            } else {&amp;#10;                                                if (((TestLoc === &quot;uncued&quot;) &amp;&amp; (ProbeType === &quot;DiffLocUN&quot;))) {&amp;#10;                                                    testloc = uncueloclist[loc_idx];&amp;#10;                                                    otherloc = uncueloclist[(1 - loc_idx)];&amp;#10;                                                    selected_idx = util.index(loc_list, otherloc);&amp;#10;                                                    teststimset = [[(rcolor[selected_idx] + rshape[4])], [(rcolor[4] + rshape[selected_idx])]];&amp;#10;                                                    pick_idx = Math.random.randint(0, 1);&amp;#10;                                                    teststim = teststimset[pick_idx];&amp;#10;                                                } else {&amp;#10;                                                    if (((TestLoc === &quot;uncued&quot;) &amp;&amp; (ProbeType === &quot;NN&quot;))) {&amp;#10;                                                        testloc = uncueloclist[loc_idx];&amp;#10;                                                        teststim = (rcolor[4] + rshape[4]);&amp;#10;                                                    }&amp;#10;                                                }&amp;#10;                                            }&amp;#10;                                        }&amp;#10;                                    }&amp;#10;                                }&amp;#10;                            }&amp;#10;                        }&amp;#10;                    }&amp;#10;                }&amp;#10;            }&amp;#10;        }&amp;#10;    }&amp;#10;}&amp;#10;if ((TestAns === &quot;same&quot;)) {&amp;#10;    key = &quot;s&quot;;&amp;#10;} else {&amp;#10;    if ((TestAns === &quot;diff&quot;)) {&amp;#10;        key = &quot;k&quot;;&amp;#10;    }&amp;#10;}&amp;#10;" valType="extendedCode" updates="constant" name="Begin JS Routine"/>
+        <Param val="color_list = ['stimuli/yellow/','stimuli/red/','stimuli/green/','stimuli/fuchsia/','stimuli/cyan/'] #color category&amp;#10;shape_list = ['a.png','b.png','c.png','d.png','e.png'] #shape category&amp;#10;loc_list = [(-2.5,2.5), (2.5, 2.5), (-2.5, -2.5), (2.5, -2.5)] #location category&amp;#10;&amp;#10;import random&amp;#10;rcolor = random.sample(color_list,5)&amp;#10;rshape = random.sample(shape_list,5)&amp;#10;&amp;#10;if CueType == &quot;Unilateral&quot;:&amp;#10;    cuelocset = [[loc_list[0], loc_list[2]],[loc_list[1], loc_list[3]]]&amp;#10;    uncuelocset = [[loc_list[1], loc_list[3]], [loc_list[0], loc_list[2]]]&amp;#10;elif CueType == &quot;Bilateral&quot;:&amp;#10;    cuelocset = [[loc_list[0], loc_list[1]],[loc_list[2], loc_list[3]]]&amp;#10;    uncuelocset = [[loc_list[2], loc_list[3]], [loc_list[0], loc_list[1]]]&amp;#10;elif CueType == &quot;Diagonal&quot;:&amp;#10;    cuelocset = [[loc_list[0], loc_list[3]],[loc_list[1], loc_list[2]]]&amp;#10;    uncuelocset = [[loc_list[1], loc_list[2]], [loc_list[0], loc_list[3]]]&amp;#10;&amp;#10;stim1 = rcolor[0]+rshape[0]&amp;#10;stim2 = rcolor[1]+rshape[1]&amp;#10;stim3 = rcolor[2]+rshape[2]&amp;#10;stim4 = rcolor[3]+rshape[3]&amp;#10;&amp;#10;# Cue phase=====&amp;#10;set_idx = random.randint(0,1)&amp;#10;cueloclist = cuelocset[set_idx]&amp;#10;uncueloclist = uncuelocset[set_idx]&amp;#10;&amp;#10;# Test phase=====&amp;#10;loc_idx = random.randint(0,1)&amp;#10;&amp;#10;if TestLoc == &quot;cued&quot; and ProbeType == &quot;DiffLocCued&quot;:&amp;#10;    testloc = cueloclist[loc_idx]&amp;#10;    otherloc = cueloclist[1-loc_idx]&amp;#10;    &amp;#10;    selected_idx = loc_list.index(otherloc)&amp;#10;    teststim = rcolor[selected_idx] + rshape[selected_idx]&amp;#10;&amp;#10;elif TestLoc == &quot;cued&quot; and ProbeType == &quot;SameLocCued&quot;: &amp;#10;    testloc = cueloclist[loc_idx]&amp;#10;    &amp;#10;    selected_idx = loc_list.index(testloc)&amp;#10;    teststim = rcolor[selected_idx] + rshape[selected_idx]&amp;#10;&amp;#10;elif TestLoc == &quot;cued&quot; and ProbeType == &quot;DiffLocUncued&quot;: &amp;#10;    testloc = cueloclist[loc_idx]&amp;#10;    otherloc = uncueloclist[loc_idx]&amp;#10;    &amp;#10;    selected_idx = loc_list.index(otherloc)&amp;#10;    teststim = rcolor[selected_idx] + rshape[selected_idx]&amp;#10;&amp;#10;elif TestLoc == &quot;cued&quot; and ProbeType == &quot;SameLocCN&quot;: &amp;#10;    testloc = cueloclist[loc_idx]&amp;#10;&amp;#10;    selected_idx = loc_list.index(testloc)&amp;#10;    teststimset = [rcolor[selected_idx] + rshape[4], rcolor[4] + rshape[selected_idx]]&amp;#10;    pick_idx = random.randint(0,1)&amp;#10;    teststim = teststimset[pick_idx]&amp;#10;&amp;#10;elif TestLoc == &quot;cued&quot; and ProbeType == &quot;DiffLocCN&quot;: &amp;#10;    testloc = cueloclist[loc_idx]&amp;#10;    otherloc = cueloclist[1-loc_idx]&amp;#10;    &amp;#10;    selected_idx = loc_list.index(otherloc)&amp;#10;    teststimset = [rcolor[selected_idx] + rshape[4], rcolor[4] + rshape[selected_idx]]&amp;#10;    pick_idx = random.randint(0,1)&amp;#10;    teststim = teststimset[pick_idx]&amp;#10;&amp;#10;elif TestLoc == &quot;cued&quot; and ProbeType == &quot;DiffLocUN&quot;: &amp;#10;    testloc = cueloclist[loc_idx]&amp;#10;    otherloc = uncueloclist[loc_idx]&amp;#10;    &amp;#10;    selected_idx = loc_list.index(otherloc)&amp;#10;    teststimset = [rcolor[selected_idx] + rshape[4], rcolor[4] + rshape[selected_idx]]&amp;#10;    pick_idx = random.randint(0,1)&amp;#10;    teststim = teststimset[pick_idx]&amp;#10;&amp;#10;elif TestLoc == &quot;cued&quot; and ProbeType == &quot;NN&quot;: &amp;#10;    testloc = cueloclist[loc_idx]&amp;#10;&amp;#10;    teststim = rcolor[4] + rshape[4]&amp;#10;&amp;#10;elif TestLoc == &quot;uncued&quot; and ProbeType == &quot;DiffLocCued&quot;: &amp;#10;    testloc = uncueloclist[loc_idx]&amp;#10;    otherloc = cueloclist[loc_idx]&amp;#10;    &amp;#10;    selected_idx = loc_list.index(otherloc)&amp;#10;    teststim = rcolor[selected_idx] + rshape[selected_idx]&amp;#10;&amp;#10;elif TestLoc == &quot;uncued&quot; and ProbeType == &quot;DiffLocUncued&quot;: &amp;#10;    testloc = uncueloclist[loc_idx]&amp;#10;    otherloc = uncueloclist[1-loc_idx]&amp;#10;    &amp;#10;    selected_idx = loc_list.index(otherloc)&amp;#10;    teststim = rcolor[selected_idx] + rshape[selected_idx]&amp;#10;&amp;#10;elif TestLoc == &quot;uncued&quot; and ProbeType == &quot;SameLocUncued&quot;: &amp;#10;    testloc = uncueloclist[loc_idx]&amp;#10;    &amp;#10;    selected_idx = loc_list.index(testloc)&amp;#10;    teststim = rcolor[selected_idx] + rshape[selected_idx]&amp;#10;&amp;#10;elif TestLoc == &quot;uncued&quot; and ProbeType == &quot;SameLocUN&quot;: &amp;#10;    testloc = uncueloclist[loc_idx]&amp;#10;&amp;#10;    selected_idx = loc_list.index(testloc)&amp;#10;    teststimset = [rcolor[selected_idx] + rshape[4], rcolor[4] + rshape[selected_idx]]&amp;#10;    pick_idx = random.randint(0,1)&amp;#10;    teststim = teststimset[pick_idx]&amp;#10;&amp;#10;elif TestLoc == &quot;uncued&quot; and ProbeType == &quot;DiffLocCN&quot;: &amp;#10;    testloc = uncueloclist[loc_idx]&amp;#10;    otherloc = cueloclist[loc_idx]&amp;#10;    &amp;#10;    selected_idx = loc_list.index(otherloc)&amp;#10;    teststimset = [rcolor[selected_idx] + rshape[4], rcolor[4] + rshape[selected_idx]]&amp;#10;    pick_idx = random.randint(0,1)&amp;#10;    teststim = teststimset[pick_idx]&amp;#10;&amp;#10;elif TestLoc == &quot;uncued&quot; and ProbeType == &quot;DiffLocUN&quot;: &amp;#10;    testloc = uncueloclist[loc_idx]&amp;#10;    otherloc = uncueloclist[1-loc_idx]&amp;#10;    &amp;#10;    selected_idx = loc_list.index(otherloc)&amp;#10;    teststimset = [rcolor[selected_idx] + rshape[4], rcolor[4] + rshape[selected_idx]]&amp;#10;    pick_idx = random.randint(0,1)&amp;#10;    teststim = teststimset[pick_idx]&amp;#10;    &amp;#10;elif TestLoc == &quot;uncued&quot; and ProbeType == &quot;NN&quot;: &amp;#10;    testloc = uncueloclist[loc_idx]&amp;#10;&amp;#10;    teststim = rcolor[4] + rshape[4]&amp;#10;&amp;#10;# Test phase=====&amp;#10;if TestAns == &quot;same&quot;:&amp;#10;    key = &quot;s&quot;&amp;#10;elif TestAns == &quot;diff&quot;:&amp;#10;    key = &quot;k&quot;&amp;#10; " valType="extendedCode" updates="constant" name="Begin Routine"/>
+        <Param val="Py" valType="str" updates="None" name="Code Type"/>
+        <Param val="" valType="extendedCode" updates="constant" name="Each Frame"/>
+        <Param val="" valType="extendedCode" updates="constant" name="Each JS Frame"/>
+        <Param val="" valType="extendedCode" updates="constant" name="End Experiment"/>
+        <Param val="" valType="extendedCode" updates="constant" name="End JS Experiment"/>
+        <Param val="" valType="extendedCode" updates="constant" name="End JS Routine"/>
+        <Param val="" valType="extendedCode" updates="constant" name="End Routine"/>
+        <Param val="False" valType="bool" updates="None" name="disabled"/>
+        <Param val="MainCode1" valType="code" updates="None" name="name"/>
+      </CodeComponent>
+      <PolygonComponent name="Start_blank" plugin="None">
+        <Param val="center" valType="str" updates="constant" name="anchor"/>
+        <Param val="rgb" valType="str" updates="constant" name="colorSpace"/>
+        <Param val="1" valType="num" updates="constant" name="contrast"/>
+        <Param val="False" valType="bool" updates="None" name="disabled"/>
+        <Param val="False" valType="code" updates="constant" name="draggable"/>
+        <Param val="" valType="code" updates="None" name="durationEstim"/>
+        <Param val="black" valType="color" updates="constant" name="fillColor"/>
+        <Param val="linear" valType="str" updates="constant" name="interpolate"/>
+        <Param val="black" valType="color" updates="constant" name="lineColor"/>
+        <Param val="1" valType="num" updates="constant" name="lineWidth"/>
+        <Param val="4" valType="int" updates="constant" name="nVertices"/>
+        <Param val="Start_blank" valType="code" updates="None" name="name"/>
+        <Param val="" valType="num" updates="constant" name="opacity"/>
+        <Param val="0" valType="num" updates="constant" name="ori"/>
+        <Param val="(0, 0)" valType="list" updates="constant" name="pos"/>
+        <Param val="False" valType="bool" updates="None" name="saveStartStop"/>
+        <Param val="cross" valType="str" updates="None" name="shape"/>
+        <Param val="(0.5, 0.5)" valType="list" updates="constant" name="size"/>
+        <Param val="" valType="code" updates="None" name="startEstim"/>
+        <Param val="time (s)" valType="str" updates="None" name="startType"/>
+        <Param val="0.0" valType="code" updates="None" name="startVal"/>
+        <Param val="duration (s)" valType="str" updates="None" name="stopType"/>
+        <Param val="0.8" valType="code" updates="constant" name="stopVal"/>
+        <Param val="True" valType="bool" updates="None" name="syncScreenRefresh"/>
+        <Param val="from exp settings" valType="str" updates="None" name="units"/>
+        <Param val="" valType="code" updates="None" name="validator"/>
+        <Param val="" valType="list" updates="constant" name="vertices"/>
+      </PolygonComponent>
+      <ImageComponent name="Mstim1" plugin="None">
+        <Param val="center" valType="str" updates="constant" name="anchor"/>
+        <Param val="$[1,1,1]" valType="color" updates="constant" name="color"/>
+        <Param val="rgb" valType="str" updates="constant" name="colorSpace"/>
+        <Param val="1" valType="num" updates="constant" name="contrast"/>
+        <Param val="False" valType="bool" updates="None" name="disabled"/>
+        <Param val="False" valType="code" updates="constant" name="draggable"/>
+        <Param val="" valType="code" updates="None" name="durationEstim"/>
+        <Param val="False" valType="bool" updates="constant" name="flipHoriz"/>
+        <Param val="False" valType="bool" updates="constant" name="flipVert"/>
+        <Param val="$stim1" valType="file" updates="set every repeat" name="image"/>
+        <Param val="linear" valType="str" updates="constant" name="interpolate"/>
+        <Param val="" valType="str" updates="constant" name="mask"/>
+        <Param val="Mstim1" valType="code" updates="None" name="name"/>
+        <Param val="" valType="num" updates="constant" name="opacity"/>
+        <Param val="0" valType="num" updates="constant" name="ori"/>
+        <Param val="loc_list[0]" valType="list" updates="set every repeat" name="pos"/>
+        <Param val="False" valType="bool" updates="None" name="saveStartStop"/>
+        <Param val="(1.8,1.8)" valType="list" updates="constant" name="size"/>
+        <Param val="" valType="code" updates="None" name="startEstim"/>
+        <Param val="time (s)" valType="str" updates="None" name="startType"/>
+        <Param val="0.3" valType="code" updates="None" name="startVal"/>
+        <Param val="duration (s)" valType="str" updates="None" name="stopType"/>
+        <Param val="0.5" valType="code" updates="constant" name="stopVal"/>
+        <Param val="True" valType="bool" updates="None" name="syncScreenRefresh"/>
+        <Param val="128" valType="num" updates="constant" name="texture resolution"/>
+        <Param val="from exp settings" valType="str" updates="None" name="units"/>
+        <Param val="" valType="code" updates="None" name="validator"/>
+      </ImageComponent>
+      <ImageComponent name="Mstim2" plugin="None">
+        <Param val="center" valType="str" updates="constant" name="anchor"/>
+        <Param val="$[1,1,1]" valType="color" updates="constant" name="color"/>
+        <Param val="rgb" valType="str" updates="constant" name="colorSpace"/>
+        <Param val="1" valType="num" updates="constant" name="contrast"/>
+        <Param val="False" valType="bool" updates="None" name="disabled"/>
+        <Param val="False" valType="code" updates="constant" name="draggable"/>
+        <Param val="" valType="code" updates="None" name="durationEstim"/>
+        <Param val="False" valType="bool" updates="constant" name="flipHoriz"/>
+        <Param val="False" valType="bool" updates="constant" name="flipVert"/>
+        <Param val="$stim2" valType="file" updates="set every repeat" name="image"/>
+        <Param val="linear" valType="str" updates="constant" name="interpolate"/>
+        <Param val="" valType="str" updates="constant" name="mask"/>
+        <Param val="Mstim2" valType="code" updates="None" name="name"/>
+        <Param val="" valType="num" updates="constant" name="opacity"/>
+        <Param val="0" valType="num" updates="constant" name="ori"/>
+        <Param val="loc_list[1]" valType="list" updates="set every repeat" name="pos"/>
+        <Param val="False" valType="bool" updates="None" name="saveStartStop"/>
+        <Param val="(1.8,1.8)" valType="list" updates="constant" name="size"/>
+        <Param val="" valType="code" updates="None" name="startEstim"/>
+        <Param val="time (s)" valType="str" updates="None" name="startType"/>
+        <Param val="0.3" valType="code" updates="None" name="startVal"/>
+        <Param val="duration (s)" valType="str" updates="None" name="stopType"/>
+        <Param val="0.5" valType="code" updates="constant" name="stopVal"/>
+        <Param val="True" valType="bool" updates="None" name="syncScreenRefresh"/>
+        <Param val="128" valType="num" updates="constant" name="texture resolution"/>
+        <Param val="from exp settings" valType="str" updates="None" name="units"/>
+        <Param val="" valType="code" updates="None" name="validator"/>
+      </ImageComponent>
+      <ImageComponent name="Mstim3" plugin="None">
+        <Param val="center" valType="str" updates="constant" name="anchor"/>
+        <Param val="$[1,1,1]" valType="color" updates="constant" name="color"/>
+        <Param val="rgb" valType="str" updates="constant" name="colorSpace"/>
+        <Param val="1" valType="num" updates="constant" name="contrast"/>
+        <Param val="False" valType="bool" updates="None" name="disabled"/>
+        <Param val="False" valType="code" updates="constant" name="draggable"/>
+        <Param val="" valType="code" updates="None" name="durationEstim"/>
+        <Param val="False" valType="bool" updates="constant" name="flipHoriz"/>
+        <Param val="False" valType="bool" updates="constant" name="flipVert"/>
+        <Param val="$stim3" valType="file" updates="set every repeat" name="image"/>
+        <Param val="linear" valType="str" updates="constant" name="interpolate"/>
+        <Param val="" valType="str" updates="constant" name="mask"/>
+        <Param val="Mstim3" valType="code" updates="None" name="name"/>
+        <Param val="" valType="num" updates="constant" name="opacity"/>
+        <Param val="0" valType="num" updates="constant" name="ori"/>
+        <Param val="loc_list[2]" valType="list" updates="set every repeat" name="pos"/>
+        <Param val="False" valType="bool" updates="None" name="saveStartStop"/>
+        <Param val="(1.8,1.8)" valType="list" updates="constant" name="size"/>
+        <Param val="" valType="code" updates="None" name="startEstim"/>
+        <Param val="time (s)" valType="str" updates="None" name="startType"/>
+        <Param val="0.3" valType="code" updates="None" name="startVal"/>
+        <Param val="duration (s)" valType="str" updates="None" name="stopType"/>
+        <Param val="0.5" valType="code" updates="constant" name="stopVal"/>
+        <Param val="True" valType="bool" updates="None" name="syncScreenRefresh"/>
+        <Param val="128" valType="num" updates="constant" name="texture resolution"/>
+        <Param val="from exp settings" valType="str" updates="None" name="units"/>
+        <Param val="" valType="code" updates="None" name="validator"/>
+      </ImageComponent>
+      <ImageComponent name="Mstim4" plugin="None">
+        <Param val="center" valType="str" updates="constant" name="anchor"/>
+        <Param val="$[1,1,1]" valType="color" updates="constant" name="color"/>
+        <Param val="rgb" valType="str" updates="constant" name="colorSpace"/>
+        <Param val="1" valType="num" updates="constant" name="contrast"/>
+        <Param val="False" valType="bool" updates="None" name="disabled"/>
+        <Param val="False" valType="code" updates="constant" name="draggable"/>
+        <Param val="" valType="code" updates="None" name="durationEstim"/>
+        <Param val="False" valType="bool" updates="constant" name="flipHoriz"/>
+        <Param val="False" valType="bool" updates="constant" name="flipVert"/>
+        <Param val="$stim4" valType="file" updates="set every repeat" name="image"/>
+        <Param val="linear" valType="str" updates="constant" name="interpolate"/>
+        <Param val="" valType="str" updates="constant" name="mask"/>
+        <Param val="Mstim4" valType="code" updates="None" name="name"/>
+        <Param val="" valType="num" updates="constant" name="opacity"/>
+        <Param val="0" valType="num" updates="constant" name="ori"/>
+        <Param val="loc_list[3]" valType="list" updates="set every repeat" name="pos"/>
+        <Param val="False" valType="bool" updates="None" name="saveStartStop"/>
+        <Param val="(1.8,1.8)" valType="list" updates="constant" name="size"/>
+        <Param val="" valType="code" updates="None" name="startEstim"/>
+        <Param val="time (s)" valType="str" updates="None" name="startType"/>
+        <Param val="0.3" valType="code" updates="None" name="startVal"/>
+        <Param val="duration (s)" valType="str" updates="None" name="stopType"/>
+        <Param val="0.5" valType="code" updates="constant" name="stopVal"/>
+        <Param val="True" valType="bool" updates="None" name="syncScreenRefresh"/>
+        <Param val="128" valType="num" updates="constant" name="texture resolution"/>
+        <Param val="from exp settings" valType="str" updates="None" name="units"/>
+        <Param val="" valType="code" updates="None" name="validator"/>
+      </ImageComponent>
+      <PolygonComponent name="Mholder1" plugin="None">
+        <Param val="center" valType="str" updates="constant" name="anchor"/>
+        <Param val="rgb" valType="str" updates="constant" name="colorSpace"/>
+        <Param val="1" valType="num" updates="constant" name="contrast"/>
+        <Param val="False" valType="bool" updates="None" name="disabled"/>
+        <Param val="False" valType="code" updates="constant" name="draggable"/>
+        <Param val="" valType="code" updates="None" name="durationEstim"/>
+        <Param val="" valType="color" updates="constant" name="fillColor"/>
+        <Param val="linear" valType="str" updates="constant" name="interpolate"/>
+        <Param val="black" valType="color" updates="constant" name="lineColor"/>
+        <Param val="3" valType="num" updates="constant" name="lineWidth"/>
+        <Param val="4" valType="int" updates="constant" name="nVertices"/>
+        <Param val="Mholder1" valType="code" updates="None" name="name"/>
+        <Param val="" valType="num" updates="constant" name="opacity"/>
+        <Param val="0" valType="num" updates="constant" name="ori"/>
+        <Param val="loc_list[0]" valType="list" updates="set every repeat" name="pos"/>
+        <Param val="False" valType="bool" updates="None" name="saveStartStop"/>
+        <Param val="rectangle" valType="str" updates="None" name="shape"/>
+        <Param val="(2.4,2.4)" valType="list" updates="constant" name="size"/>
+        <Param val="" valType="code" updates="None" name="startEstim"/>
+        <Param val="time (s)" valType="str" updates="None" name="startType"/>
+        <Param val="0" valType="code" updates="None" name="startVal"/>
+        <Param val="duration (s)" valType="str" updates="None" name="stopType"/>
+        <Param val="0.8" valType="code" updates="constant" name="stopVal"/>
+        <Param val="True" valType="bool" updates="None" name="syncScreenRefresh"/>
+        <Param val="from exp settings" valType="str" updates="None" name="units"/>
+        <Param val="" valType="code" updates="None" name="validator"/>
+        <Param val="" valType="list" updates="constant" name="vertices"/>
+      </PolygonComponent>
+      <PolygonComponent name="Mholder2" plugin="None">
+        <Param val="center" valType="str" updates="constant" name="anchor"/>
+        <Param val="rgb" valType="str" updates="constant" name="colorSpace"/>
+        <Param val="1" valType="num" updates="constant" name="contrast"/>
+        <Param val="False" valType="bool" updates="None" name="disabled"/>
+        <Param val="False" valType="code" updates="constant" name="draggable"/>
+        <Param val="" valType="code" updates="None" name="durationEstim"/>
+        <Param val="" valType="color" updates="constant" name="fillColor"/>
+        <Param val="linear" valType="str" updates="constant" name="interpolate"/>
+        <Param val="black" valType="color" updates="constant" name="lineColor"/>
+        <Param val="3" valType="num" updates="constant" name="lineWidth"/>
+        <Param val="4" valType="int" updates="constant" name="nVertices"/>
+        <Param val="Mholder2" valType="code" updates="None" name="name"/>
+        <Param val="" valType="num" updates="constant" name="opacity"/>
+        <Param val="0" valType="num" updates="constant" name="ori"/>
+        <Param val="loc_list[1]" valType="list" updates="set every repeat" name="pos"/>
+        <Param val="False" valType="bool" updates="None" name="saveStartStop"/>
+        <Param val="rectangle" valType="str" updates="None" name="shape"/>
+        <Param val="(2.4,2.4)" valType="list" updates="constant" name="size"/>
+        <Param val="" valType="code" updates="None" name="startEstim"/>
+        <Param val="time (s)" valType="str" updates="None" name="startType"/>
+        <Param val="0" valType="code" updates="None" name="startVal"/>
+        <Param val="duration (s)" valType="str" updates="None" name="stopType"/>
+        <Param val="0.8" valType="code" updates="constant" name="stopVal"/>
+        <Param val="True" valType="bool" updates="None" name="syncScreenRefresh"/>
+        <Param val="from exp settings" valType="str" updates="None" name="units"/>
+        <Param val="" valType="code" updates="None" name="validator"/>
+        <Param val="" valType="list" updates="constant" name="vertices"/>
+      </PolygonComponent>
+      <PolygonComponent name="Mholder3" plugin="None">
+        <Param val="center" valType="str" updates="constant" name="anchor"/>
+        <Param val="rgb" valType="str" updates="constant" name="colorSpace"/>
+        <Param val="1" valType="num" updates="constant" name="contrast"/>
+        <Param val="False" valType="bool" updates="None" name="disabled"/>
+        <Param val="False" valType="code" updates="constant" name="draggable"/>
+        <Param val="" valType="code" updates="None" name="durationEstim"/>
+        <Param val="" valType="color" updates="constant" name="fillColor"/>
+        <Param val="linear" valType="str" updates="constant" name="interpolate"/>
+        <Param val="black" valType="color" updates="constant" name="lineColor"/>
+        <Param val="3" valType="num" updates="constant" name="lineWidth"/>
+        <Param val="4" valType="int" updates="constant" name="nVertices"/>
+        <Param val="Mholder3" valType="code" updates="None" name="name"/>
+        <Param val="" valType="num" updates="constant" name="opacity"/>
+        <Param val="0" valType="num" updates="constant" name="ori"/>
+        <Param val="loc_list[2]" valType="list" updates="set every repeat" name="pos"/>
+        <Param val="False" valType="bool" updates="None" name="saveStartStop"/>
+        <Param val="rectangle" valType="str" updates="None" name="shape"/>
+        <Param val="(2.4,2.4)" valType="list" updates="constant" name="size"/>
+        <Param val="" valType="code" updates="None" name="startEstim"/>
+        <Param val="time (s)" valType="str" updates="None" name="startType"/>
+        <Param val="0" valType="code" updates="None" name="startVal"/>
+        <Param val="duration (s)" valType="str" updates="None" name="stopType"/>
+        <Param val="0.8" valType="code" updates="constant" name="stopVal"/>
+        <Param val="True" valType="bool" updates="None" name="syncScreenRefresh"/>
+        <Param val="from exp settings" valType="str" updates="None" name="units"/>
+        <Param val="" valType="code" updates="None" name="validator"/>
+        <Param val="" valType="list" updates="constant" name="vertices"/>
+      </PolygonComponent>
+      <PolygonComponent name="Mholder4" plugin="None">
+        <Param val="center" valType="str" updates="constant" name="anchor"/>
+        <Param val="rgb" valType="str" updates="constant" name="colorSpace"/>
+        <Param val="1" valType="num" updates="constant" name="contrast"/>
+        <Param val="False" valType="bool" updates="None" name="disabled"/>
+        <Param val="False" valType="code" updates="constant" name="draggable"/>
+        <Param val="" valType="code" updates="None" name="durationEstim"/>
+        <Param val="" valType="color" updates="constant" name="fillColor"/>
+        <Param val="linear" valType="str" updates="constant" name="interpolate"/>
+        <Param val="black" valType="color" updates="constant" name="lineColor"/>
+        <Param val="3" valType="num" updates="constant" name="lineWidth"/>
+        <Param val="4" valType="int" updates="constant" name="nVertices"/>
+        <Param val="Mholder4" valType="code" updates="None" name="name"/>
+        <Param val="" valType="num" updates="constant" name="opacity"/>
+        <Param val="0" valType="num" updates="constant" name="ori"/>
+        <Param val="loc_list[3]" valType="list" updates="set every repeat" name="pos"/>
+        <Param val="False" valType="bool" updates="None" name="saveStartStop"/>
+        <Param val="rectangle" valType="str" updates="None" name="shape"/>
+        <Param val="(2.4,2.4)" valType="list" updates="constant" name="size"/>
+        <Param val="" valType="code" updates="None" name="startEstim"/>
+        <Param val="time (s)" valType="str" updates="None" name="startType"/>
+        <Param val="0" valType="code" updates="None" name="startVal"/>
+        <Param val="duration (s)" valType="str" updates="None" name="stopType"/>
+        <Param val="0.8" valType="code" updates="constant" name="stopVal"/>
+        <Param val="True" valType="bool" updates="None" name="syncScreenRefresh"/>
+        <Param val="from exp settings" valType="str" updates="None" name="units"/>
+        <Param val="" valType="code" updates="None" name="validator"/>
+        <Param val="" valType="list" updates="constant" name="vertices"/>
+      </PolygonComponent>
+    </Routine>
+    <Routine name="Main_Cue">
+      <RoutineSettingsComponent name="Main_Cue" plugin="None">
+        <Param val="none" valType="str" updates="None" name="backgroundFit"/>
+        <Param val="" valType="str" updates="None" name="backgroundImg"/>
+        <Param val="$[0,0,0]" valType="color" updates="None" name="color"/>
+        <Param val="rgb" valType="str" updates="None" name="colorSpace"/>
+        <Param val="" valType="str" updates="constant" name="desc"/>
+        <Param val="False" valType="bool" updates="None" name="disabled"/>
+        <Param val="" valType="code" updates="None" name="durationEstim"/>
+        <Param val="False" valType="code" updates="None" name="forceNonSlip"/>
+        <Param val="Main_Cue" valType="code" updates="None" name="name"/>
+        <Param val="True" valType="bool" updates="None" name="saveStartStop"/>
+        <Param val="" valType="code" updates="constant" name="skipIf"/>
+        <Param val="duration (s)" valType="str" updates="None" name="stopType"/>
+        <Param val="" valType="code" updates="constant" name="stopVal"/>
+        <Param val="False" valType="bool" updates="None" name="useWindowParams"/>
+      </RoutineSettingsComponent>
+      <PolygonComponent name="Mholder_u1" plugin="None">
+        <Param val="center" valType="str" updates="constant" name="anchor"/>
+        <Param val="rgb" valType="str" updates="constant" name="colorSpace"/>
+        <Param val="1" valType="num" updates="constant" name="contrast"/>
+        <Param val="False" valType="bool" updates="None" name="disabled"/>
+        <Param val="False" valType="code" updates="constant" name="draggable"/>
+        <Param val="" valType="code" updates="None" name="durationEstim"/>
+        <Param val="" valType="color" updates="constant" name="fillColor"/>
+        <Param val="linear" valType="str" updates="constant" name="interpolate"/>
+        <Param val="black" valType="color" updates="constant" name="lineColor"/>
+        <Param val="3" valType="num" updates="constant" name="lineWidth"/>
+        <Param val="4" valType="int" updates="constant" name="nVertices"/>
+        <Param val="Mholder_u1" valType="code" updates="None" name="name"/>
+        <Param val="" valType="num" updates="constant" name="opacity"/>
+        <Param val="0" valType="num" updates="constant" name="ori"/>
+        <Param val="uncueloclist[0]" valType="list" updates="set every repeat" name="pos"/>
+        <Param val="False" valType="bool" updates="None" name="saveStartStop"/>
+        <Param val="rectangle" valType="str" updates="None" name="shape"/>
+        <Param val="(2.4,2.4)" valType="list" updates="constant" name="size"/>
+        <Param val="" valType="code" updates="None" name="startEstim"/>
+        <Param val="time (s)" valType="str" updates="None" name="startType"/>
+        <Param val="0" valType="code" updates="None" name="startVal"/>
+        <Param val="duration (s)" valType="str" updates="None" name="stopType"/>
+        <Param val="0.9" valType="code" updates="constant" name="stopVal"/>
+        <Param val="True" valType="bool" updates="None" name="syncScreenRefresh"/>
+        <Param val="from exp settings" valType="str" updates="None" name="units"/>
+        <Param val="" valType="code" updates="None" name="validator"/>
+        <Param val="" valType="list" updates="constant" name="vertices"/>
+      </PolygonComponent>
+      <PolygonComponent name="Mholder_u2" plugin="None">
+        <Param val="center" valType="str" updates="constant" name="anchor"/>
+        <Param val="rgb" valType="str" updates="constant" name="colorSpace"/>
+        <Param val="1" valType="num" updates="constant" name="contrast"/>
+        <Param val="False" valType="bool" updates="None" name="disabled"/>
+        <Param val="False" valType="code" updates="constant" name="draggable"/>
+        <Param val="" valType="code" updates="None" name="durationEstim"/>
+        <Param val="" valType="color" updates="constant" name="fillColor"/>
+        <Param val="linear" valType="str" updates="constant" name="interpolate"/>
+        <Param val="black" valType="color" updates="constant" name="lineColor"/>
+        <Param val="3" valType="num" updates="constant" name="lineWidth"/>
+        <Param val="4" valType="int" updates="constant" name="nVertices"/>
+        <Param val="Mholder_u2" valType="code" updates="None" name="name"/>
+        <Param val="" valType="num" updates="constant" name="opacity"/>
+        <Param val="0" valType="num" updates="constant" name="ori"/>
+        <Param val="uncueloclist[1]" valType="list" updates="set every repeat" name="pos"/>
+        <Param val="False" valType="bool" updates="None" name="saveStartStop"/>
+        <Param val="rectangle" valType="str" updates="None" name="shape"/>
+        <Param val="(2.4,2.4)" valType="list" updates="constant" name="size"/>
+        <Param val="" valType="code" updates="None" name="startEstim"/>
+        <Param val="time (s)" valType="str" updates="None" name="startType"/>
+        <Param val="0" valType="code" updates="None" name="startVal"/>
+        <Param val="duration (s)" valType="str" updates="None" name="stopType"/>
+        <Param val="0.9" valType="code" updates="constant" name="stopVal"/>
+        <Param val="True" valType="bool" updates="None" name="syncScreenRefresh"/>
+        <Param val="from exp settings" valType="str" updates="None" name="units"/>
+        <Param val="" valType="code" updates="None" name="validator"/>
+        <Param val="" valType="list" updates="constant" name="vertices"/>
+      </PolygonComponent>
+      <PolygonComponent name="Mholder_c1_1" plugin="None">
+        <Param val="center" valType="str" updates="constant" name="anchor"/>
+        <Param val="rgb" valType="str" updates="constant" name="colorSpace"/>
+        <Param val="1" valType="num" updates="constant" name="contrast"/>
+        <Param val="False" valType="bool" updates="None" name="disabled"/>
+        <Param val="False" valType="code" updates="constant" name="draggable"/>
+        <Param val="" valType="code" updates="None" name="durationEstim"/>
+        <Param val="" valType="color" updates="constant" name="fillColor"/>
+        <Param val="linear" valType="str" updates="constant" name="interpolate"/>
+        <Param val="black" valType="color" updates="constant" name="lineColor"/>
+        <Param val="3" valType="num" updates="constant" name="lineWidth"/>
+        <Param val="4" valType="int" updates="constant" name="nVertices"/>
+        <Param val="Mholder_c1_1" valType="code" updates="None" name="name"/>
+        <Param val="" valType="num" updates="constant" name="opacity"/>
+        <Param val="0" valType="num" updates="constant" name="ori"/>
+        <Param val="cueloclist[0]" valType="list" updates="set every repeat" name="pos"/>
+        <Param val="False" valType="bool" updates="None" name="saveStartStop"/>
+        <Param val="rectangle" valType="str" updates="None" name="shape"/>
+        <Param val="(2.4,2.4)" valType="list" updates="constant" name="size"/>
+        <Param val="" valType="code" updates="None" name="startEstim"/>
+        <Param val="time (s)" valType="str" updates="None" name="startType"/>
+        <Param val="0" valType="code" updates="None" name="startVal"/>
+        <Param val="duration (s)" valType="str" updates="None" name="stopType"/>
+        <Param val="0.2" valType="code" updates="constant" name="stopVal"/>
+        <Param val="True" valType="bool" updates="None" name="syncScreenRefresh"/>
+        <Param val="from exp settings" valType="str" updates="None" name="units"/>
+        <Param val="" valType="code" updates="None" name="validator"/>
+        <Param val="" valType="list" updates="constant" name="vertices"/>
+      </PolygonComponent>
+      <PolygonComponent name="Mholder_c1_2" plugin="None">
+        <Param val="center" valType="str" updates="constant" name="anchor"/>
+        <Param val="rgb" valType="str" updates="constant" name="colorSpace"/>
+        <Param val="1" valType="num" updates="constant" name="contrast"/>
+        <Param val="False" valType="bool" updates="None" name="disabled"/>
+        <Param val="False" valType="code" updates="constant" name="draggable"/>
+        <Param val="" valType="code" updates="None" name="durationEstim"/>
+        <Param val="" valType="color" updates="constant" name="fillColor"/>
+        <Param val="linear" valType="str" updates="constant" name="interpolate"/>
+        <Param val="white" valType="color" updates="constant" name="lineColor"/>
+        <Param val="5" valType="num" updates="constant" name="lineWidth"/>
+        <Param val="4" valType="int" updates="constant" name="nVertices"/>
+        <Param val="Mholder_c1_2" valType="code" updates="None" name="name"/>
+        <Param val="" valType="num" updates="constant" name="opacity"/>
+        <Param val="0" valType="num" updates="constant" name="ori"/>
+        <Param val="cueloclist[0]" valType="list" updates="set every repeat" name="pos"/>
+        <Param val="False" valType="bool" updates="None" name="saveStartStop"/>
+        <Param val="rectangle" valType="str" updates="None" name="shape"/>
+        <Param val="(2.4,2.4)" valType="list" updates="constant" name="size"/>
+        <Param val="" valType="code" updates="None" name="startEstim"/>
+        <Param val="time (s)" valType="str" updates="None" name="startType"/>
+        <Param val="0.2" valType="code" updates="None" name="startVal"/>
+        <Param val="duration (s)" valType="str" updates="None" name="stopType"/>
+        <Param val="0.2" valType="code" updates="constant" name="stopVal"/>
+        <Param val="True" valType="bool" updates="None" name="syncScreenRefresh"/>
+        <Param val="from exp settings" valType="str" updates="None" name="units"/>
+        <Param val="" valType="code" updates="None" name="validator"/>
+        <Param val="" valType="list" updates="constant" name="vertices"/>
+      </PolygonComponent>
+      <PolygonComponent name="Mholder_c1_3" plugin="None">
+        <Param val="center" valType="str" updates="constant" name="anchor"/>
+        <Param val="rgb" valType="str" updates="constant" name="colorSpace"/>
+        <Param val="1" valType="num" updates="constant" name="contrast"/>
+        <Param val="False" valType="bool" updates="None" name="disabled"/>
+        <Param val="False" valType="code" updates="constant" name="draggable"/>
+        <Param val="" valType="code" updates="None" name="durationEstim"/>
+        <Param val="" valType="color" updates="constant" name="fillColor"/>
+        <Param val="linear" valType="str" updates="constant" name="interpolate"/>
+        <Param val="black" valType="color" updates="constant" name="lineColor"/>
+        <Param val="3" valType="num" updates="constant" name="lineWidth"/>
+        <Param val="4" valType="int" updates="constant" name="nVertices"/>
+        <Param val="Mholder_c1_3" valType="code" updates="None" name="name"/>
+        <Param val="" valType="num" updates="constant" name="opacity"/>
+        <Param val="0" valType="num" updates="constant" name="ori"/>
+        <Param val="cueloclist[0]" valType="list" updates="set every repeat" name="pos"/>
+        <Param val="False" valType="bool" updates="None" name="saveStartStop"/>
+        <Param val="rectangle" valType="str" updates="None" name="shape"/>
+        <Param val="(2.4,2.4)" valType="list" updates="constant" name="size"/>
+        <Param val="" valType="code" updates="None" name="startEstim"/>
+        <Param val="time (s)" valType="str" updates="None" name="startType"/>
+        <Param val="0.4" valType="code" updates="None" name="startVal"/>
+        <Param val="duration (s)" valType="str" updates="None" name="stopType"/>
+        <Param val="0.5" valType="code" updates="constant" name="stopVal"/>
+        <Param val="True" valType="bool" updates="None" name="syncScreenRefresh"/>
+        <Param val="from exp settings" valType="str" updates="None" name="units"/>
+        <Param val="" valType="code" updates="None" name="validator"/>
+        <Param val="" valType="list" updates="constant" name="vertices"/>
+      </PolygonComponent>
+      <PolygonComponent name="Mholder_c2_1" plugin="None">
+        <Param val="center" valType="str" updates="constant" name="anchor"/>
+        <Param val="rgb" valType="str" updates="constant" name="colorSpace"/>
+        <Param val="1" valType="num" updates="constant" name="contrast"/>
+        <Param val="False" valType="bool" updates="None" name="disabled"/>
+        <Param val="False" valType="code" updates="constant" name="draggable"/>
+        <Param val="" valType="code" updates="None" name="durationEstim"/>
+        <Param val="" valType="color" updates="constant" name="fillColor"/>
+        <Param val="linear" valType="str" updates="constant" name="interpolate"/>
+        <Param val="black" valType="color" updates="constant" name="lineColor"/>
+        <Param val="3" valType="num" updates="constant" name="lineWidth"/>
+        <Param val="4" valType="int" updates="constant" name="nVertices"/>
+        <Param val="Mholder_c2_1" valType="code" updates="None" name="name"/>
+        <Param val="" valType="num" updates="constant" name="opacity"/>
+        <Param val="0" valType="num" updates="constant" name="ori"/>
+        <Param val="cueloclist[1]" valType="list" updates="set every repeat" name="pos"/>
+        <Param val="False" valType="bool" updates="None" name="saveStartStop"/>
+        <Param val="rectangle" valType="str" updates="None" name="shape"/>
+        <Param val="(2.4,2.4)" valType="list" updates="constant" name="size"/>
+        <Param val="" valType="code" updates="None" name="startEstim"/>
+        <Param val="time (s)" valType="str" updates="None" name="startType"/>
+        <Param val="0" valType="code" updates="None" name="startVal"/>
+        <Param val="duration (s)" valType="str" updates="None" name="stopType"/>
+        <Param val="0.2" valType="code" updates="constant" name="stopVal"/>
+        <Param val="True" valType="bool" updates="None" name="syncScreenRefresh"/>
+        <Param val="from exp settings" valType="str" updates="None" name="units"/>
+        <Param val="" valType="code" updates="None" name="validator"/>
+        <Param val="" valType="list" updates="constant" name="vertices"/>
+      </PolygonComponent>
+      <PolygonComponent name="Mholder_c2_2" plugin="None">
+        <Param val="center" valType="str" updates="constant" name="anchor"/>
+        <Param val="rgb" valType="str" updates="constant" name="colorSpace"/>
+        <Param val="1" valType="num" updates="constant" name="contrast"/>
+        <Param val="False" valType="bool" updates="None" name="disabled"/>
+        <Param val="False" valType="code" updates="constant" name="draggable"/>
+        <Param val="" valType="code" updates="None" name="durationEstim"/>
+        <Param val="" valType="color" updates="constant" name="fillColor"/>
+        <Param val="linear" valType="str" updates="constant" name="interpolate"/>
+        <Param val="white" valType="color" updates="constant" name="lineColor"/>
+        <Param val="5" valType="num" updates="constant" name="lineWidth"/>
+        <Param val="4" valType="int" updates="constant" name="nVertices"/>
+        <Param val="Mholder_c2_2" valType="code" updates="None" name="name"/>
+        <Param val="" valType="num" updates="constant" name="opacity"/>
+        <Param val="0" valType="num" updates="constant" name="ori"/>
+        <Param val="cueloclist[1]" valType="list" updates="set every repeat" name="pos"/>
+        <Param val="False" valType="bool" updates="None" name="saveStartStop"/>
+        <Param val="rectangle" valType="str" updates="None" name="shape"/>
+        <Param val="(2.4,2.4)" valType="list" updates="constant" name="size"/>
+        <Param val="" valType="code" updates="None" name="startEstim"/>
+        <Param val="time (s)" valType="str" updates="None" name="startType"/>
+        <Param val="0.2" valType="code" updates="None" name="startVal"/>
+        <Param val="duration (s)" valType="str" updates="None" name="stopType"/>
+        <Param val="0.2" valType="code" updates="constant" name="stopVal"/>
+        <Param val="True" valType="bool" updates="None" name="syncScreenRefresh"/>
+        <Param val="from exp settings" valType="str" updates="None" name="units"/>
+        <Param val="" valType="code" updates="None" name="validator"/>
+        <Param val="" valType="list" updates="constant" name="vertices"/>
+      </PolygonComponent>
+      <PolygonComponent name="Mholder_c2_3" plugin="None">
+        <Param val="center" valType="str" updates="constant" name="anchor"/>
+        <Param val="rgb" valType="str" updates="constant" name="colorSpace"/>
+        <Param val="1" valType="num" updates="constant" name="contrast"/>
+        <Param val="False" valType="bool" updates="None" name="disabled"/>
+        <Param val="False" valType="code" updates="constant" name="draggable"/>
+        <Param val="" valType="code" updates="None" name="durationEstim"/>
+        <Param val="" valType="color" updates="constant" name="fillColor"/>
+        <Param val="linear" valType="str" updates="constant" name="interpolate"/>
+        <Param val="black" valType="color" updates="constant" name="lineColor"/>
+        <Param val="3" valType="num" updates="constant" name="lineWidth"/>
+        <Param val="4" valType="int" updates="constant" name="nVertices"/>
+        <Param val="Mholder_c2_3" valType="code" updates="None" name="name"/>
+        <Param val="" valType="num" updates="constant" name="opacity"/>
+        <Param val="0" valType="num" updates="constant" name="ori"/>
+        <Param val="cueloclist[1]" valType="list" updates="set every repeat" name="pos"/>
+        <Param val="False" valType="bool" updates="None" name="saveStartStop"/>
+        <Param val="rectangle" valType="str" updates="None" name="shape"/>
+        <Param val="(2.4,2.4)" valType="list" updates="constant" name="size"/>
+        <Param val="" valType="code" updates="None" name="startEstim"/>
+        <Param val="time (s)" valType="str" updates="None" name="startType"/>
+        <Param val="0.4" valType="code" updates="None" name="startVal"/>
+        <Param val="duration (s)" valType="str" updates="None" name="stopType"/>
+        <Param val="0.5" valType="code" updates="constant" name="stopVal"/>
+        <Param val="True" valType="bool" updates="None" name="syncScreenRefresh"/>
+        <Param val="from exp settings" valType="str" updates="None" name="units"/>
+        <Param val="" valType="code" updates="None" name="validator"/>
+        <Param val="" valType="list" updates="constant" name="vertices"/>
+      </PolygonComponent>
+      <PolygonComponent name="Main_fixation1" plugin="None">
+        <Param val="center" valType="str" updates="constant" name="anchor"/>
+        <Param val="rgb" valType="str" updates="constant" name="colorSpace"/>
+        <Param val="1" valType="num" updates="constant" name="contrast"/>
+        <Param val="False" valType="bool" updates="None" name="disabled"/>
+        <Param val="False" valType="code" updates="constant" name="draggable"/>
+        <Param val="" valType="code" updates="None" name="durationEstim"/>
+        <Param val="black" valType="color" updates="constant" name="fillColor"/>
+        <Param val="linear" valType="str" updates="constant" name="interpolate"/>
+        <Param val="black" valType="color" updates="constant" name="lineColor"/>
+        <Param val="1" valType="num" updates="constant" name="lineWidth"/>
+        <Param val="4" valType="int" updates="constant" name="nVertices"/>
+        <Param val="Main_fixation1" valType="code" updates="None" name="name"/>
+        <Param val="" valType="num" updates="constant" name="opacity"/>
+        <Param val="0" valType="num" updates="constant" name="ori"/>
+        <Param val="(0, 0)" valType="list" updates="constant" name="pos"/>
+        <Param val="False" valType="bool" updates="None" name="saveStartStop"/>
+        <Param val="cross" valType="str" updates="None" name="shape"/>
+        <Param val="(0.5, 0.5)" valType="list" updates="constant" name="size"/>
+        <Param val="" valType="code" updates="None" name="startEstim"/>
+        <Param val="time (s)" valType="str" updates="None" name="startType"/>
+        <Param val="0" valType="code" updates="None" name="startVal"/>
+        <Param val="duration (s)" valType="str" updates="None" name="stopType"/>
+        <Param val="0.9" valType="code" updates="constant" name="stopVal"/>
+        <Param val="True" valType="bool" updates="None" name="syncScreenRefresh"/>
+        <Param val="from exp settings" valType="str" updates="None" name="units"/>
+        <Param val="" valType="code" updates="None" name="validator"/>
+        <Param val="" valType="list" updates="constant" name="vertices"/>
+      </PolygonComponent>
+    </Routine>
+    <Routine name="Main_Test">
+      <RoutineSettingsComponent name="Main_Test" plugin="None">
+        <Param val="none" valType="str" updates="None" name="backgroundFit"/>
+        <Param val="" valType="str" updates="None" name="backgroundImg"/>
+        <Param val="$[0,0,0]" valType="color" updates="None" name="color"/>
+        <Param val="rgb" valType="str" updates="None" name="colorSpace"/>
+        <Param val="" valType="str" updates="constant" name="desc"/>
+        <Param val="False" valType="bool" updates="None" name="disabled"/>
+        <Param val="" valType="code" updates="None" name="durationEstim"/>
+        <Param val="False" valType="code" updates="None" name="forceNonSlip"/>
+        <Param val="Main_Test" valType="code" updates="None" name="name"/>
+        <Param val="True" valType="bool" updates="None" name="saveStartStop"/>
+        <Param val="" valType="code" updates="constant" name="skipIf"/>
+        <Param val="duration (s)" valType="str" updates="None" name="stopType"/>
+        <Param val="" valType="code" updates="constant" name="stopVal"/>
+        <Param val="False" valType="bool" updates="None" name="useWindowParams"/>
+      </RoutineSettingsComponent>
+      <PolygonComponent name="Main_fixation2" plugin="None">
+        <Param val="center" valType="str" updates="constant" name="anchor"/>
+        <Param val="rgb" valType="str" updates="constant" name="colorSpace"/>
+        <Param val="1" valType="num" updates="constant" name="contrast"/>
+        <Param val="False" valType="bool" updates="None" name="disabled"/>
+        <Param val="False" valType="code" updates="constant" name="draggable"/>
+        <Param val="" valType="code" updates="None" name="durationEstim"/>
+        <Param val="black" valType="color" updates="constant" name="fillColor"/>
+        <Param val="linear" valType="str" updates="constant" name="interpolate"/>
+        <Param val="black" valType="color" updates="constant" name="lineColor"/>
+        <Param val="1" valType="num" updates="constant" name="lineWidth"/>
+        <Param val="4" valType="int" updates="constant" name="nVertices"/>
+        <Param val="Main_fixation2" valType="code" updates="None" name="name"/>
+        <Param val="" valType="num" updates="constant" name="opacity"/>
+        <Param val="0" valType="num" updates="constant" name="ori"/>
+        <Param val="(0, 0)" valType="list" updates="constant" name="pos"/>
+        <Param val="False" valType="bool" updates="None" name="saveStartStop"/>
+        <Param val="cross" valType="str" updates="None" name="shape"/>
+        <Param val="(0.5, 0.5)" valType="list" updates="constant" name="size"/>
+        <Param val="" valType="code" updates="None" name="startEstim"/>
+        <Param val="time (s)" valType="str" updates="None" name="startType"/>
+        <Param val="0.0" valType="code" updates="None" name="startVal"/>
+        <Param val="duration (s)" valType="str" updates="None" name="stopType"/>
+        <Param val="" valType="code" updates="constant" name="stopVal"/>
+        <Param val="True" valType="bool" updates="None" name="syncScreenRefresh"/>
+        <Param val="from exp settings" valType="str" updates="None" name="units"/>
+        <Param val="" valType="code" updates="None" name="validator"/>
+        <Param val="" valType="list" updates="constant" name="vertices"/>
+      </PolygonComponent>
+      <PolygonComponent name="MTholder1" plugin="None">
+        <Param val="center" valType="str" updates="constant" name="anchor"/>
+        <Param val="rgb" valType="str" updates="constant" name="colorSpace"/>
+        <Param val="1" valType="num" updates="constant" name="contrast"/>
+        <Param val="False" valType="bool" updates="None" name="disabled"/>
+        <Param val="False" valType="code" updates="constant" name="draggable"/>
+        <Param val="" valType="code" updates="None" name="durationEstim"/>
+        <Param val="" valType="color" updates="constant" name="fillColor"/>
+        <Param val="linear" valType="str" updates="constant" name="interpolate"/>
+        <Param val="black" valType="color" updates="constant" name="lineColor"/>
+        <Param val="3" valType="num" updates="constant" name="lineWidth"/>
+        <Param val="4" valType="int" updates="constant" name="nVertices"/>
+        <Param val="MTholder1" valType="code" updates="None" name="name"/>
+        <Param val="" valType="num" updates="constant" name="opacity"/>
+        <Param val="0" valType="num" updates="constant" name="ori"/>
+        <Param val="loc_list[0]" valType="list" updates="set every repeat" name="pos"/>
+        <Param val="True" valType="bool" updates="None" name="saveStartStop"/>
+        <Param val="rectangle" valType="str" updates="None" name="shape"/>
+        <Param val="(2.4,2.4)" valType="list" updates="constant" name="size"/>
+        <Param val="" valType="code" updates="None" name="startEstim"/>
+        <Param val="time (s)" valType="str" updates="None" name="startType"/>
+        <Param val="0" valType="code" updates="None" name="startVal"/>
+        <Param val="duration (s)" valType="str" updates="None" name="stopType"/>
+        <Param val="" valType="code" updates="constant" name="stopVal"/>
+        <Param val="True" valType="bool" updates="None" name="syncScreenRefresh"/>
+        <Param val="from exp settings" valType="str" updates="None" name="units"/>
+        <Param val="" valType="code" updates="None" name="validator"/>
+        <Param val="" valType="list" updates="constant" name="vertices"/>
+      </PolygonComponent>
+      <PolygonComponent name="MTholder2" plugin="None">
+        <Param val="center" valType="str" updates="constant" name="anchor"/>
+        <Param val="rgb" valType="str" updates="constant" name="colorSpace"/>
+        <Param val="1" valType="num" updates="constant" name="contrast"/>
+        <Param val="False" valType="bool" updates="None" name="disabled"/>
+        <Param val="False" valType="code" updates="constant" name="draggable"/>
+        <Param val="" valType="code" updates="None" name="durationEstim"/>
+        <Param val="" valType="color" updates="constant" name="fillColor"/>
+        <Param val="linear" valType="str" updates="constant" name="interpolate"/>
+        <Param val="black" valType="color" updates="constant" name="lineColor"/>
+        <Param val="3" valType="num" updates="constant" name="lineWidth"/>
+        <Param val="4" valType="int" updates="constant" name="nVertices"/>
+        <Param val="MTholder2" valType="code" updates="None" name="name"/>
+        <Param val="" valType="num" updates="constant" name="opacity"/>
+        <Param val="0" valType="num" updates="constant" name="ori"/>
+        <Param val="loc_list[1]" valType="list" updates="set every repeat" name="pos"/>
+        <Param val="True" valType="bool" updates="None" name="saveStartStop"/>
+        <Param val="rectangle" valType="str" updates="None" name="shape"/>
+        <Param val="(2.4,2.4)" valType="list" updates="constant" name="size"/>
+        <Param val="" valType="code" updates="None" name="startEstim"/>
+        <Param val="time (s)" valType="str" updates="None" name="startType"/>
+        <Param val="0" valType="code" updates="None" name="startVal"/>
+        <Param val="duration (s)" valType="str" updates="None" name="stopType"/>
+        <Param val="" valType="code" updates="constant" name="stopVal"/>
+        <Param val="True" valType="bool" updates="None" name="syncScreenRefresh"/>
+        <Param val="from exp settings" valType="str" updates="None" name="units"/>
+        <Param val="" valType="code" updates="None" name="validator"/>
+        <Param val="" valType="list" updates="constant" name="vertices"/>
+      </PolygonComponent>
+      <PolygonComponent name="MTholder3" plugin="None">
+        <Param val="center" valType="str" updates="constant" name="anchor"/>
+        <Param val="rgb" valType="str" updates="constant" name="colorSpace"/>
+        <Param val="1" valType="num" updates="constant" name="contrast"/>
+        <Param val="False" valType="bool" updates="None" name="disabled"/>
+        <Param val="False" valType="code" updates="constant" name="draggable"/>
+        <Param val="" valType="code" updates="None" name="durationEstim"/>
+        <Param val="" valType="color" updates="constant" name="fillColor"/>
+        <Param val="linear" valType="str" updates="constant" name="interpolate"/>
+        <Param val="black" valType="color" updates="constant" name="lineColor"/>
+        <Param val="3" valType="num" updates="constant" name="lineWidth"/>
+        <Param val="4" valType="int" updates="constant" name="nVertices"/>
+        <Param val="MTholder3" valType="code" updates="None" name="name"/>
+        <Param val="" valType="num" updates="constant" name="opacity"/>
+        <Param val="0" valType="num" updates="constant" name="ori"/>
+        <Param val="loc_list[2]" valType="list" updates="set every repeat" name="pos"/>
+        <Param val="True" valType="bool" updates="None" name="saveStartStop"/>
+        <Param val="rectangle" valType="str" updates="None" name="shape"/>
+        <Param val="(2.4,2.4)" valType="list" updates="constant" name="size"/>
+        <Param val="" valType="code" updates="None" name="startEstim"/>
+        <Param val="time (s)" valType="str" updates="None" name="startType"/>
+        <Param val="0" valType="code" updates="None" name="startVal"/>
+        <Param val="duration (s)" valType="str" updates="None" name="stopType"/>
+        <Param val="" valType="code" updates="constant" name="stopVal"/>
+        <Param val="True" valType="bool" updates="None" name="syncScreenRefresh"/>
+        <Param val="from exp settings" valType="str" updates="None" name="units"/>
+        <Param val="" valType="code" updates="None" name="validator"/>
+        <Param val="" valType="list" updates="constant" name="vertices"/>
+      </PolygonComponent>
+      <PolygonComponent name="MTholder4" plugin="None">
+        <Param val="center" valType="str" updates="constant" name="anchor"/>
+        <Param val="rgb" valType="str" updates="constant" name="colorSpace"/>
+        <Param val="1" valType="num" updates="constant" name="contrast"/>
+        <Param val="False" valType="bool" updates="None" name="disabled"/>
+        <Param val="False" valType="code" updates="constant" name="draggable"/>
+        <Param val="" valType="code" updates="None" name="durationEstim"/>
+        <Param val="" valType="color" updates="constant" name="fillColor"/>
+        <Param val="linear" valType="str" updates="constant" name="interpolate"/>
+        <Param val="black" valType="color" updates="constant" name="lineColor"/>
+        <Param val="3" valType="num" updates="constant" name="lineWidth"/>
+        <Param val="4" valType="int" updates="constant" name="nVertices"/>
+        <Param val="MTholder4" valType="code" updates="None" name="name"/>
+        <Param val="" valType="num" updates="constant" name="opacity"/>
+        <Param val="0" valType="num" updates="constant" name="ori"/>
+        <Param val="loc_list[3]" valType="list" updates="set every repeat" name="pos"/>
+        <Param val="True" valType="bool" updates="None" name="saveStartStop"/>
+        <Param val="rectangle" valType="str" updates="None" name="shape"/>
+        <Param val="(2.4,2.4)" valType="list" updates="constant" name="size"/>
+        <Param val="" valType="code" updates="None" name="startEstim"/>
+        <Param val="time (s)" valType="str" updates="None" name="startType"/>
+        <Param val="0" valType="code" updates="None" name="startVal"/>
+        <Param val="duration (s)" valType="str" updates="None" name="stopType"/>
+        <Param val="" valType="code" updates="constant" name="stopVal"/>
+        <Param val="True" valType="bool" updates="None" name="syncScreenRefresh"/>
+        <Param val="from exp settings" valType="str" updates="None" name="units"/>
+        <Param val="" valType="code" updates="None" name="validator"/>
+        <Param val="" valType="list" updates="constant" name="vertices"/>
+      </PolygonComponent>
+      <ImageComponent name="MTstim" plugin="None">
+        <Param val="center" valType="str" updates="constant" name="anchor"/>
+        <Param val="$[1,1,1]" valType="color" updates="constant" name="color"/>
+        <Param val="rgb" valType="str" updates="constant" name="colorSpace"/>
+        <Param val="1" valType="num" updates="constant" name="contrast"/>
+        <Param val="False" valType="bool" updates="None" name="disabled"/>
+        <Param val="False" valType="code" updates="constant" name="draggable"/>
+        <Param val="" valType="code" updates="None" name="durationEstim"/>
+        <Param val="False" valType="bool" updates="constant" name="flipHoriz"/>
+        <Param val="False" valType="bool" updates="constant" name="flipVert"/>
+        <Param val="$teststim" valType="file" updates="set every repeat" name="image"/>
+        <Param val="linear" valType="str" updates="constant" name="interpolate"/>
+        <Param val="" valType="str" updates="constant" name="mask"/>
+        <Param val="MTstim" valType="code" updates="None" name="name"/>
+        <Param val="" valType="num" updates="constant" name="opacity"/>
+        <Param val="0" valType="num" updates="constant" name="ori"/>
+        <Param val="testloc" valType="list" updates="set every repeat" name="pos"/>
+        <Param val="True" valType="bool" updates="None" name="saveStartStop"/>
+        <Param val="(1.8,1.8)" valType="list" updates="constant" name="size"/>
+        <Param val="" valType="code" updates="None" name="startEstim"/>
+        <Param val="time (s)" valType="str" updates="None" name="startType"/>
+        <Param val="0" valType="code" updates="None" name="startVal"/>
+        <Param val="duration (s)" valType="str" updates="None" name="stopType"/>
+        <Param val="" valType="code" updates="constant" name="stopVal"/>
+        <Param val="True" valType="bool" updates="None" name="syncScreenRefresh"/>
+        <Param val="128" valType="num" updates="constant" name="texture resolution"/>
+        <Param val="from exp settings" valType="str" updates="None" name="units"/>
+        <Param val="" valType="code" updates="None" name="validator"/>
+      </ImageComponent>
+      <KeyboardComponent name="MTkey" plugin="None">
+        <Param val="'s','k'" valType="list" updates="constant" name="allowedKeys"/>
+        <Param val="$key" valType="str" updates="constant" name="correctAns"/>
+        <Param val="" valType="str" updates="None" name="deviceLabel"/>
+        <Param val="False" valType="bool" updates="None" name="disabled"/>
+        <Param val="True" valType="bool" updates="constant" name="discard previous"/>
+        <Param val="" valType="code" updates="None" name="durationEstim"/>
+        <Param val="True" valType="bool" updates="constant" name="forceEndRoutine"/>
+        <Param val="MTkey" valType="code" updates="None" name="name"/>
+        <Param val="press" valType="str" updates="constant" name="registerOn"/>
+        <Param val="True" valType="bool" updates="None" name="saveStartStop"/>
+        <Param val="" valType="code" updates="None" name="startEstim"/>
+        <Param val="time (s)" valType="str" updates="None" name="startType"/>
+        <Param val="0.0" valType="code" updates="None" name="startVal"/>
+        <Param val="duration (s)" valType="str" updates="None" name="stopType"/>
+        <Param val="" valType="code" updates="constant" name="stopVal"/>
+        <Param val="first key" valType="str" updates="constant" name="store"/>
+        <Param val="True" valType="bool" updates="constant" name="storeCorrect"/>
+        <Param val="True" valType="bool" updates="constant" name="syncScreenRefresh"/>
+      </KeyboardComponent>
+    </Routine>
+    <Routine name="Main_TestFeedback">
+      <RoutineSettingsComponent name="Main_TestFeedback" plugin="None">
+        <Param val="none" valType="str" updates="None" name="backgroundFit"/>
+        <Param val="" valType="str" updates="None" name="backgroundImg"/>
+        <Param val="$[0,0,0]" valType="color" updates="None" name="color"/>
+        <Param val="rgb" valType="str" updates="None" name="colorSpace"/>
+        <Param val="" valType="str" updates="constant" name="desc"/>
+        <Param val="False" valType="bool" updates="None" name="disabled"/>
+        <Param val="" valType="code" updates="None" name="durationEstim"/>
+        <Param val="False" valType="code" updates="None" name="forceNonSlip"/>
+        <Param val="Main_TestFeedback" valType="code" updates="None" name="name"/>
+        <Param val="True" valType="bool" updates="None" name="saveStartStop"/>
+        <Param val="" valType="code" updates="constant" name="skipIf"/>
+        <Param val="duration (s)" valType="str" updates="None" name="stopType"/>
+        <Param val="" valType="code" updates="constant" name="stopVal"/>
+        <Param val="False" valType="bool" updates="None" name="useWindowParams"/>
+      </RoutineSettingsComponent>
+      <CodeComponent name="MainCode2" plugin="None">
+        <Param val="" valType="extendedCode" updates="constant" name="Before Experiment"/>
+        <Param val="" valType="extendedCode" updates="constant" name="Before JS Experiment"/>
+        <Param val="" valType="extendedCode" updates="constant" name="Begin Experiment"/>
+        <Param val="" valType="extendedCode" updates="constant" name="Begin JS Experiment"/>
+        <Param val="" valType="extendedCode" updates="constant" name="Begin JS Routine"/>
+        <Param val="if MTkey.corr == 1:&amp;#10;    Mfeedback = &quot;정답입니다!&quot;&amp;#10;elif MTkey.corr == 0:&amp;#10;    Mfeedback = &quot;틀렸습니다!&quot;&amp;#10;" valType="extendedCode" updates="constant" name="Begin Routine"/>
+        <Param val="Py" valType="str" updates="None" name="Code Type"/>
+        <Param val="" valType="extendedCode" updates="constant" name="Each Frame"/>
+        <Param val="" valType="extendedCode" updates="constant" name="Each JS Frame"/>
+        <Param val="" valType="extendedCode" updates="constant" name="End Experiment"/>
+        <Param val="" valType="extendedCode" updates="constant" name="End JS Experiment"/>
+        <Param val="" valType="extendedCode" updates="constant" name="End JS Routine"/>
+        <Param val="" valType="extendedCode" updates="constant" name="End Routine"/>
+        <Param val="False" valType="bool" updates="None" name="disabled"/>
+        <Param val="MainCode2" valType="code" updates="None" name="name"/>
+      </CodeComponent>
+      <TextComponent name="Mfeedback_show" plugin="None">
+        <Param val="black" valType="color" updates="constant" name="color"/>
+        <Param val="rgb" valType="str" updates="constant" name="colorSpace"/>
+        <Param val="1" valType="num" updates="constant" name="contrast"/>
+        <Param val="False" valType="bool" updates="None" name="disabled"/>
+        <Param val="False" valType="code" updates="constant" name="draggable"/>
+        <Param val="" valType="code" updates="None" name="durationEstim"/>
+        <Param val="None" valType="str" updates="constant" name="flip"/>
+        <Param val="Nanum Gothic" valType="str" updates="constant" name="font"/>
+        <Param val="LTR" valType="str" updates="None" name="languageStyle"/>
+        <Param val="1" valType="num" updates="constant" name="letterHeight"/>
+        <Param val="Mfeedback_show" valType="code" updates="None" name="name"/>
+        <Param val="" valType="num" updates="constant" name="opacity"/>
+        <Param val="0" valType="num" updates="constant" name="ori"/>
+        <Param val="(0, 0)" valType="list" updates="constant" name="pos"/>
+        <Param val="True" valType="bool" updates="None" name="saveStartStop"/>
+        <Param val="" valType="code" updates="None" name="startEstim"/>
+        <Param val="time (s)" valType="str" updates="None" name="startType"/>
+        <Param val="0.0" valType="code" updates="None" name="startVal"/>
+        <Param val="duration (s)" valType="str" updates="None" name="stopType"/>
+        <Param val="0.5" valType="code" updates="constant" name="stopVal"/>
+        <Param val="True" valType="bool" updates="None" name="syncScreenRefresh"/>
+        <Param val="$Mfeedback" valType="str" updates="set every repeat" name="text"/>
+        <Param val="from exp settings" valType="str" updates="None" name="units"/>
+        <Param val="" valType="code" updates="None" name="validator"/>
+        <Param val="" valType="num" updates="constant" name="wrapWidth"/>
+      </TextComponent>
+    </Routine>
+    <Routine name="Optional_break">
+      <RoutineSettingsComponent name="Optional_break" plugin="None">
+        <Param val="none" valType="str" updates="None" name="backgroundFit"/>
+        <Param val="" valType="str" updates="None" name="backgroundImg"/>
+        <Param val="$[0,0,0]" valType="color" updates="None" name="color"/>
+        <Param val="rgb" valType="str" updates="None" name="colorSpace"/>
+        <Param val="" valType="str" updates="constant" name="desc"/>
+        <Param val="False" valType="bool" updates="None" name="disabled"/>
+        <Param val="" valType="code" updates="None" name="durationEstim"/>
+        <Param val="False" valType="code" updates="None" name="forceNonSlip"/>
+        <Param val="Optional_break" valType="code" updates="None" name="name"/>
+        <Param val="True" valType="bool" updates="None" name="saveStartStop"/>
+        <Param val="" valType="code" updates="constant" name="skipIf"/>
+        <Param val="duration (s)" valType="str" updates="None" name="stopType"/>
+        <Param val="" valType="code" updates="constant" name="stopVal"/>
+        <Param val="False" valType="bool" updates="None" name="useWindowParams"/>
+      </RoutineSettingsComponent>
+      <TextComponent name="break_msg" plugin="None">
+        <Param val="black" valType="color" updates="constant" name="color"/>
+        <Param val="rgb" valType="str" updates="constant" name="colorSpace"/>
+        <Param val="1" valType="num" updates="constant" name="contrast"/>
+        <Param val="False" valType="bool" updates="None" name="disabled"/>
+        <Param val="False" valType="code" updates="constant" name="draggable"/>
+        <Param val="" valType="code" updates="None" name="durationEstim"/>
+        <Param val="None" valType="str" updates="constant" name="flip"/>
+        <Param val="Nanum Gothic" valType="str" updates="constant" name="font"/>
+        <Param val="LTR" valType="str" updates="None" name="languageStyle"/>
+        <Param val="0.8" valType="num" updates="constant" name="letterHeight"/>
+        <Param val="break_msg" valType="code" updates="None" name="name"/>
+        <Param val="" valType="num" updates="constant" name="opacity"/>
+        <Param val="0" valType="num" updates="constant" name="ori"/>
+        <Param val="(0, 0)" valType="list" updates="constant" name="pos"/>
+        <Param val="True" valType="bool" updates="None" name="saveStartStop"/>
+        <Param val="" valType="code" updates="None" name="startEstim"/>
+        <Param val="time (s)" valType="str" updates="None" name="startType"/>
+        <Param val="0.0" valType="code" updates="None" name="startVal"/>
+        <Param val="duration (s)" valType="str" updates="None" name="stopType"/>
+        <Param val="" valType="code" updates="constant" name="stopVal"/>
+        <Param val="True" valType="bool" updates="None" name="syncScreenRefresh"/>
+        <Param val="$break_message_txt" valType="str" updates="set every repeat" name="text"/>
+        <Param val="from exp settings" valType="str" updates="None" name="units"/>
+        <Param val="" valType="code" updates="None" name="validator"/>
+        <Param val="150" valType="num" updates="constant" name="wrapWidth"/>
+      </TextComponent>
+      <KeyboardComponent name="key_resp" plugin="None">
+        <Param val="'space'" valType="list" updates="constant" name="allowedKeys"/>
+        <Param val="" valType="str" updates="constant" name="correctAns"/>
+        <Param val="" valType="str" updates="None" name="deviceLabel"/>
+        <Param val="False" valType="bool" updates="None" name="disabled"/>
+        <Param val="True" valType="bool" updates="constant" name="discard previous"/>
+        <Param val="" valType="code" updates="None" name="durationEstim"/>
+        <Param val="True" valType="bool" updates="constant" name="forceEndRoutine"/>
+        <Param val="key_resp" valType="code" updates="None" name="name"/>
+        <Param val="press" valType="str" updates="constant" name="registerOn"/>
+        <Param val="True" valType="bool" updates="None" name="saveStartStop"/>
+        <Param val="" valType="code" updates="None" name="startEstim"/>
+        <Param val="time (s)" valType="str" updates="None" name="startType"/>
+        <Param val="0" valType="code" updates="None" name="startVal"/>
+        <Param val="duration (s)" valType="str" updates="None" name="stopType"/>
+        <Param val="" valType="code" updates="constant" name="stopVal"/>
+        <Param val="first key" valType="str" updates="constant" name="store"/>
+        <Param val="False" valType="bool" updates="constant" name="storeCorrect"/>
+        <Param val="True" valType="bool" updates="constant" name="syncScreenRefresh"/>
+      </KeyboardComponent>
+      <CodeComponent name="Break_code" plugin="None">
+        <Param val="" valType="extendedCode" updates="constant" name="Before Experiment"/>
+        <Param val="" valType="extendedCode" updates="constant" name="Before JS Experiment"/>
+        <Param val="" valType="extendedCode" updates="constant" name="Begin Experiment"/>
+        <Param val="" valType="extendedCode" updates="constant" name="Begin JS Experiment"/>
+        <Param val="" valType="extendedCode" updates="constant" name="Begin JS Routine"/>
+        <Param val="if MainExp.thisN in [1,3,5,9]:&amp;#10;    continueRoutine= True&amp;#10;else: &amp;#10;    continueRoutine = False&amp;#10;    &amp;#10;&amp;#10;if  MainExp.thisN in [1,3,5]:&amp;#10;    break_message_txt = &quot;한 개의 블록이 끝났습니다. /n/ 잠시 쉬는 시간을 가지시고 준비되시면 /n/스페이스바를 눌러 다음을 진행해주세요&quot;&amp;#10;elif MainExp.thisN == 9:&amp;#10;    break_message_txt = &quot;실험이 끝났습니다.&quot;" valType="extendedCode" updates="constant" name="Begin Routine"/>
+        <Param val="Py" valType="str" updates="None" name="Code Type"/>
+        <Param val="keys = event.getKeys()&amp;#10;if 'space' in keys:&amp;#10;    continueRoutine = False" valType="extendedCode" updates="constant" name="Each Frame"/>
+        <Param val="" valType="extendedCode" updates="constant" name="Each JS Frame"/>
+        <Param val="" valType="extendedCode" updates="constant" name="End Experiment"/>
+        <Param val="" valType="extendedCode" updates="constant" name="End JS Experiment"/>
+        <Param val="" valType="extendedCode" updates="constant" name="End JS Routine"/>
+        <Param val="win.flip()" valType="extendedCode" updates="constant" name="End Routine"/>
+        <Param val="False" valType="bool" updates="None" name="disabled"/>
+        <Param val="Break_code" valType="code" updates="None" name="name"/>
+      </CodeComponent>
+    </Routine>
+  </Routines>
+  <Flow>
+    <Routine name="Hello"/>
+    <LoopInitiator loopType="TrialHandler" name="MainExp">
+      <Param name="Selected rows" updates="None" val="" valType="str"/>
+      <Param name="conditions" updates="None" val="[{'CueType': 'Unilateral', 'TestLoc': 'cued', 'TestAns': 'diff', 'ProbeNum': 'two', 'ProbeType': 'DiffLocCued'}, {'CueType': 'Unilateral', 'TestLoc': 'cued', 'TestAns': 'diff', 'ProbeNum': 'two', 'ProbeType': 'DiffLocCued'}, {'CueType': 'Unilateral', 'TestLoc': 'cued', 'TestAns': 'diff', 'ProbeNum': 'two', 'ProbeType': 'DiffLocCued'}, {'CueType': 'Unilateral', 'TestLoc': 'cued', 'TestAns': 'diff', 'ProbeNum': 'two', 'ProbeType': 'DiffLocCued'}, {'CueType': 'Unilateral', 'TestLoc': 'cued', 'TestAns': 'diff', 'ProbeNum': 'two', 'ProbeType': 'DiffLocCued'}, {'CueType': 'Unilateral', 'TestLoc': 'cued', 'TestAns': 'diff', 'ProbeNum': 'two', 'ProbeType': 'DiffLocCued'}, {'CueType': 'Unilateral', 'TestLoc': 'cued', 'TestAns': 'diff', 'ProbeNum': 'two', 'ProbeType': 'DiffLocUncued'}, {'CueType': 'Unilateral', 'TestLoc': 'cued', 'TestAns': 'diff', 'ProbeNum': 'two', 'ProbeType': 'DiffLocUncued'}, {'CueType': 'Unilateral', 'TestLoc': 'cued', 'TestAns': 'diff', 'ProbeNum': 'two', 'ProbeType': 'DiffLocUncued'}, {'CueType': 'Unilateral', 'TestLoc': 'cued', 'TestAns': 'diff', 'ProbeNum': 'two', 'ProbeType': 'DiffLocUncued'}, {'CueType': 'Unilateral', 'TestLoc': 'cued', 'TestAns': 'diff', 'ProbeNum': 'two', 'ProbeType': 'DiffLocUncued'}, {'CueType': 'Unilateral', 'TestLoc': 'cued', 'TestAns': 'diff', 'ProbeNum': 'two', 'ProbeType': 'DiffLocUncued'}, {'CueType': 'Unilateral', 'TestLoc': 'cued', 'TestAns': 'diff', 'ProbeNum': 'one', 'ProbeType': 'SameLocCN'}, {'CueType': 'Unilateral', 'TestLoc': 'cued', 'TestAns': 'diff', 'ProbeNum': 'one', 'ProbeType': 'SameLocCN'}, {'CueType': 'Unilateral', 'TestLoc': 'cued', 'TestAns': 'diff', 'ProbeNum': 'one', 'ProbeType': 'SameLocCN'}, {'CueType': 'Unilateral', 'TestLoc': 'cued', 'TestAns': 'diff', 'ProbeNum': 'one', 'ProbeType': 'SameLocCN'}, {'CueType': 'Unilateral', 'TestLoc': 'cued', 'TestAns': 'diff', 'ProbeNum': 'one', 'ProbeType': 'DiffLocCN'}, {'CueType': 'Unilateral', 'TestLoc': 'cued', 'TestAns': 'diff', 'ProbeNum': 'one', 'ProbeType': 'DiffLocCN'}, {'CueType': 'Unilateral', 'TestLoc': 'cued', 'TestAns': 'diff', 'ProbeNum': 'one', 'ProbeType': 'DiffLocCN'}, {'CueType': 'Unilateral', 'TestLoc': 'cued', 'TestAns': 'diff', 'ProbeNum': 'one', 'ProbeType': 'DiffLocCN'}, {'CueType': 'Unilateral', 'TestLoc': 'cued', 'TestAns': 'diff', 'ProbeNum': 'one', 'ProbeType': 'DiffLocUN'}, {'CueType': 'Unilateral', 'TestLoc': 'cued', 'TestAns': 'diff', 'ProbeNum': 'one', 'ProbeType': 'DiffLocUN'}, {'CueType': 'Unilateral', 'TestLoc': 'cued', 'TestAns': 'diff', 'ProbeNum': 'one', 'ProbeType': 'DiffLocUN'}, {'CueType': 'Unilateral', 'TestLoc': 'cued', 'TestAns': 'diff', 'ProbeNum': 'one', 'ProbeType': 'DiffLocUN'}, {'CueType': 'Unilateral', 'TestLoc': 'cued', 'TestAns': 'diff', 'ProbeNum': 'zero', 'ProbeType': 'NN'}, {'CueType': 'Unilateral', 'TestLoc': 'cued', 'TestAns': 'diff', 'ProbeNum': 'zero', 'ProbeType': 'NN'}, {'CueType': 'Unilateral', 'TestLoc': 'cued', 'TestAns': 'diff', 'ProbeNum': 'zero', 'ProbeType': 'NN'}, {'CueType': 'Unilateral', 'TestLoc': 'cued', 'TestAns': 'diff', 'ProbeNum': 'zero', 'ProbeType': 'NN'}, {'CueType': 'Unilateral', 'TestLoc': 'cued', 'TestAns': 'diff', 'ProbeNum': 'zero', 'ProbeType': 'NN'}, {'CueType': 'Unilateral', 'TestLoc': 'cued', 'TestAns': 'diff', 'ProbeNum': 'zero', 'ProbeType': 'NN'}, {'CueType': 'Unilateral', 'TestLoc': 'cued', 'TestAns': 'diff', 'ProbeNum': 'zero', 'ProbeType': 'NN'}, {'CueType': 'Unilateral', 'TestLoc': 'cued', 'TestAns': 'diff', 'ProbeNum': 'zero', 'ProbeType': 'NN'}, {'CueType': 'Unilateral', 'TestLoc': 'cued', 'TestAns': 'diff', 'ProbeNum': 'zero', 'ProbeType': 'NN'}, {'CueType': 'Unilateral', 'TestLoc': 'cued', 'TestAns': 'diff', 'ProbeNum': 'zero', 'ProbeType': 'NN'}, {'CueType': 'Unilateral', 'TestLoc': 'cued', 'TestAns': 'diff', 'ProbeNum': 'zero', 'ProbeType': 'NN'}, {'CueType': 'Unilateral', 'TestLoc': 'cued', 'TestAns': 'diff', 'ProbeNum': 'zero', 'ProbeType': 'NN'}, {'CueType': 'Unilateral', 'TestLoc': 'cued', 'TestAns': 'same', 'ProbeNum': 'same', 'ProbeType': 'SameLocCued'}, {'CueType': 'Unilateral', 'TestLoc': 'cued', 'TestAns': 'same', 'ProbeNum': 'same', 'ProbeType': 'SameLocCued'}, {'CueType': 'Unilateral', 'TestLoc': 'cued', 'TestAns': 'same', 'ProbeNum': 'same', 'ProbeType': 'SameLocCued'}, {'CueType': 'Unilateral', 'TestLoc': 'cued', 'TestAns': 'same', 'ProbeNum': 'same', 'ProbeType': 'SameLocCued'}, {'CueType': 'Unilateral', 'TestLoc': 'cued', 'TestAns': 'same', 'ProbeNum': 'same', 'ProbeType': 'SameLocCued'}, {'CueType': 'Unilateral', 'TestLoc': 'cued', 'TestAns': 'same', 'ProbeNum': 'same', 'ProbeType': 'SameLocCued'}, {'CueType': 'Unilateral', 'TestLoc': 'cued', 'TestAns': 'same', 'ProbeNum': 'same', 'ProbeType': 'SameLocCued'}, {'CueType': 'Unilateral', 'TestLoc': 'cued', 'TestAns': 'same', 'ProbeNum': 'same', 'ProbeType': 'SameLocCued'}, {'CueType': 'Unilateral', 'TestLoc': 'cued', 'TestAns': 'same', 'ProbeNum': 'same', 'ProbeType': 'SameLocCued'}, {'CueType': 'Unilateral', 'TestLoc': 'cued', 'TestAns': 'same', 'ProbeNum': 'same', 'ProbeType': 'SameLocCued'}, {'CueType': 'Unilateral', 'TestLoc': 'cued', 'TestAns': 'same', 'ProbeNum': 'same', 'ProbeType': 'SameLocCued'}, {'CueType': 'Unilateral', 'TestLoc': 'cued', 'TestAns': 'same', 'ProbeNum': 'same', 'ProbeType': 'SameLocCued'}, {'CueType': 'Unilateral', 'TestLoc': 'cued', 'TestAns': 'same', 'ProbeNum': 'same', 'ProbeType': 'SameLocCued'}, {'CueType': 'Unilateral', 'TestLoc': 'cued', 'TestAns': 'same', 'ProbeNum': 'same', 'ProbeType': 'SameLocCued'}, {'CueType': 'Unilateral', 'TestLoc': 'cued', 'TestAns': 'same', 'ProbeNum': 'same', 'ProbeType': 'SameLocCued'}, {'CueType': 'Unilateral', 'TestLoc': 'cued', 'TestAns': 'same', 'ProbeNum': 'same', 'ProbeType': 'SameLocCued'}, {'CueType': 'Unilateral', 'TestLoc': 'cued', 'TestAns': 'same', 'ProbeNum': 'same', 'ProbeType': 'SameLocCued'}, {'CueType': 'Unilateral', 'TestLoc': 'cued', 'TestAns': 'same', 'ProbeNum': 'same', 'ProbeType': 'SameLocCued'}, {'CueType': 'Unilateral', 'TestLoc': 'cued', 'TestAns': 'same', 'ProbeNum': 'same', 'ProbeType': 'SameLocCued'}, {'CueType': 'Unilateral', 'TestLoc': 'cued', 'TestAns': 'same', 'ProbeNum': 'same', 'ProbeType': 'SameLocCued'}, {'CueType': 'Unilateral', 'TestLoc': 'cued', 'TestAns': 'same', 'ProbeNum': 'same', 'ProbeType': 'SameLocCued'}, {'CueType': 'Unilateral', 'TestLoc': 'cued', 'TestAns': 'same', 'ProbeNum': 'same', 'ProbeType': 'SameLocCued'}, {'CueType': 'Unilateral', 'TestLoc': 'cued', 'TestAns': 'same', 'ProbeNum': 'same', 'ProbeType': 'SameLocCued'}, {'CueType': 'Unilateral', 'TestLoc': 'cued', 'TestAns': 'same', 'ProbeNum': 'same', 'ProbeType': 'SameLocCued'}, {'CueType': 'Unilateral', 'TestLoc': 'cued', 'TestAns': 'same', 'ProbeNum': 'same', 'ProbeType': 'SameLocCued'}, {'CueType': 'Unilateral', 'TestLoc': 'cued', 'TestAns': 'same', 'ProbeNum': 'same', 'ProbeType': 'SameLocCued'}, {'CueType': 'Unilateral', 'TestLoc': 'cued', 'TestAns': 'same', 'ProbeNum': 'same', 'ProbeType': 'SameLocCued'}, {'CueType': 'Unilateral', 'TestLoc': 'cued', 'TestAns': 'same', 'ProbeNum': 'same', 'ProbeType': 'SameLocCued'}, {'CueType': 'Unilateral', 'TestLoc': 'cued', 'TestAns': 'same', 'ProbeNum': 'same', 'ProbeType': 'SameLocCued'}, {'CueType': 'Unilateral', 'TestLoc': 'cued', 'TestAns': 'same', 'ProbeNum': 'same', 'ProbeType': 'SameLocCued'}, {'CueType': 'Unilateral', 'TestLoc': 'cued', 'TestAns': 'same', 'ProbeNum': 'same', 'ProbeType': 'SameLocCued'}, {'CueType': 'Unilateral', 'TestLoc': 'cued', 'TestAns': 'same', 'ProbeNum': 'same', 'ProbeType': 'SameLocCued'}, {'CueType': 'Unilateral', 'TestLoc': 'cued', 'TestAns': 'same', 'ProbeNum': 'same', 'ProbeType': 'SameLocCued'}, {'CueType': 'Unilateral', 'TestLoc': 'cued', 'TestAns': 'same', 'ProbeNum': 'same', 'ProbeType': 'SameLocCued'}, {'CueType': 'Unilateral', 'TestLoc': 'cued', 'TestAns': 'same', 'ProbeNum': 'same', 'ProbeType': 'SameLocCued'}, {'CueType': 'Unilateral', 'TestLoc': 'cued', 'TestAns': 'same', 'ProbeNum': 'same', 'ProbeType': 'SameLocCued'}, {'CueType': 'Unilateral', 'TestLoc': 'uncued', 'TestAns': 'diff', 'ProbeNum': 'two', 'ProbeType': 'DiffLocCued'}, {'CueType': 'Unilateral', 'TestLoc': 'uncued', 'TestAns': 'diff', 'ProbeNum': 'two', 'ProbeType': 'DiffLocCued'}, {'CueType': 'Unilateral', 'TestLoc': 'uncued', 'TestAns': 'diff', 'ProbeNum': 'two', 'ProbeType': 'DiffLocCued'}, {'CueType': 'Unilateral', 'TestLoc': 'uncued', 'TestAns': 'diff', 'ProbeNum': 'two', 'ProbeType': 'DiffLocCued'}, {'CueType': 'Unilateral', 'TestLoc': 'uncued', 'TestAns': 'diff', 'ProbeNum': 'two', 'ProbeType': 'DiffLocCued'}, {'CueType': 'Unilateral', 'TestLoc': 'uncued', 'TestAns': 'diff', 'ProbeNum': 'two', 'ProbeType': 'DiffLocCued'}, {'CueType': 'Unilateral', 'TestLoc': 'uncued', 'TestAns': 'diff', 'ProbeNum': 'two', 'ProbeType': 'DiffLocUncued'}, {'CueType': 'Unilateral', 'TestLoc': 'uncued', 'TestAns': 'diff', 'ProbeNum': 'two', 'ProbeType': 'DiffLocUncued'}, {'CueType': 'Unilateral', 'TestLoc': 'uncued', 'TestAns': 'diff', 'ProbeNum': 'two', 'ProbeType': 'DiffLocUncued'}, {'CueType': 'Unilateral', 'TestLoc': 'uncued', 'TestAns': 'diff', 'ProbeNum': 'two', 'ProbeType': 'DiffLocUncued'}, {'CueType': 'Unilateral', 'TestLoc': 'uncued', 'TestAns': 'diff', 'ProbeNum': 'two', 'ProbeType': 'DiffLocUncued'}, {'CueType': 'Unilateral', 'TestLoc': 'uncued', 'TestAns': 'diff', 'ProbeNum': 'two', 'ProbeType': 'DiffLocUncued'}, {'CueType': 'Unilateral', 'TestLoc': 'uncued', 'TestAns': 'diff', 'ProbeNum': 'one', 'ProbeType': 'DiffLocCN'}, {'CueType': 'Unilateral', 'TestLoc': 'uncued', 'TestAns': 'diff', 'ProbeNum': 'one', 'ProbeType': 'DiffLocCN'}, {'CueType': 'Unilateral', 'TestLoc': 'uncued', 'TestAns': 'diff', 'ProbeNum': 'one', 'ProbeType': 'DiffLocCN'}, {'CueType': 'Unilateral', 'TestLoc': 'uncued', 'TestAns': 'diff', 'ProbeNum': 'one', 'ProbeType': 'DiffLocCN'}, {'CueType': 'Unilateral', 'TestLoc': 'uncued', 'TestAns': 'diff', 'ProbeNum': 'one', 'ProbeType': 'SameLocUN'}, {'CueType': 'Unilateral', 'TestLoc': 'uncued', 'TestAns': 'diff', 'ProbeNum': 'one', 'ProbeType': 'SameLocUN'}, {'CueType': 'Unilateral', 'TestLoc': 'uncued', 'TestAns': 'diff', 'ProbeNum': 'one', 'ProbeType': 'SameLocUN'}, {'CueType': 'Unilateral', 'TestLoc': 'uncued', 'TestAns': 'diff', 'ProbeNum': 'one', 'ProbeType': 'SameLocUN'}, {'CueType': 'Unilateral', 'TestLoc': 'uncued', 'TestAns': 'diff', 'ProbeNum': 'one', 'ProbeType': 'DiffLocUN'}, {'CueType': 'Unilateral', 'TestLoc': 'uncued', 'TestAns': 'diff', 'ProbeNum': 'one', 'ProbeType': 'DiffLocUN'}, {'CueType': 'Unilateral', 'TestLoc': 'uncued', 'TestAns': 'diff', 'ProbeNum': 'one', 'ProbeType': 'DiffLocUN'}, {'CueType': 'Unilateral', 'TestLoc': 'uncued', 'TestAns': 'diff', 'ProbeNum': 'one', 'ProbeType': 'DiffLocUN'}, {'CueType': 'Unilateral', 'TestLoc': 'uncued', 'TestAns': 'diff', 'ProbeNum': 'zero', 'ProbeType': 'NN'}, {'CueType': 'Unilateral', 'TestLoc': 'uncued', 'TestAns': 'diff', 'ProbeNum': 'zero', 'ProbeType': 'NN'}, {'CueType': 'Unilateral', 'TestLoc': 'uncued', 'TestAns': 'diff', 'ProbeNum': 'zero', 'ProbeType': 'NN'}, {'CueType': 'Unilateral', 'TestLoc': 'uncued', 'TestAns': 'diff', 'ProbeNum': 'zero', 'ProbeType': 'NN'}, {'CueType': 'Unilateral', 'TestLoc': 'uncued', 'TestAns': 'diff', 'ProbeNum': 'zero', 'ProbeType': 'NN'}, {'CueType': 'Unilateral', 'TestLoc': 'uncued', 'TestAns': 'diff', 'ProbeNum': 'zero', 'ProbeType': 'NN'}, {'CueType': 'Unilateral', 'TestLoc': 'uncued', 'TestAns': 'diff', 'ProbeNum': 'zero', 'ProbeType': 'NN'}, {'CueType': 'Unilateral', 'TestLoc': 'uncued', 'TestAns': 'diff', 'ProbeNum': 'zero', 'ProbeType': 'NN'}, {'CueType': 'Unilateral', 'TestLoc': 'uncued', 'TestAns': 'diff', 'ProbeNum': 'zero', 'ProbeType': 'NN'}, {'CueType': 'Unilateral', 'TestLoc': 'uncued', 'TestAns': 'diff', 'ProbeNum': 'zero', 'ProbeType': 'NN'}, {'CueType': 'Unilateral', 'TestLoc': 'uncued', 'TestAns': 'diff', 'ProbeNum': 'zero', 'ProbeType': 'NN'}, {'CueType': 'Unilateral', 'TestLoc': 'uncued', 'TestAns': 'diff', 'ProbeNum': 'zero', 'ProbeType': 'NN'}, {'CueType': 'Unilateral', 'TestLoc': 'uncued', 'TestAns': 'same', 'ProbeNum': 'same', 'ProbeType': 'SameLocUncued'}, {'CueType': 'Unilateral', 'TestLoc': 'uncued', 'TestAns': 'same', 'ProbeNum': 'same', 'ProbeType': 'SameLocUncued'}, {'CueType': 'Unilateral', 'TestLoc': 'uncued', 'TestAns': 'same', 'ProbeNum': 'same', 'ProbeType': 'SameLocUncued'}, {'CueType': 'Unilateral', 'TestLoc': 'uncued', 'TestAns': 'same', 'ProbeNum': 'same', 'ProbeType': 'SameLocUncued'}, {'CueType': 'Unilateral', 'TestLoc': 'uncued', 'TestAns': 'same', 'ProbeNum': 'same', 'ProbeType': 'SameLocUncued'}, {'CueType': 'Unilateral', 'TestLoc': 'uncued', 'TestAns': 'same', 'ProbeNum': 'same', 'ProbeType': 'SameLocUncued'}, {'CueType': 'Unilateral', 'TestLoc': 'uncued', 'TestAns': 'same', 'ProbeNum': 'same', 'ProbeType': 'SameLocUncued'}, {'CueType': 'Unilateral', 'TestLoc': 'uncued', 'TestAns': 'same', 'ProbeNum': 'same', 'ProbeType': 'SameLocUncued'}, {'CueType': 'Unilateral', 'TestLoc': 'uncued', 'TestAns': 'same', 'ProbeNum': 'same', 'ProbeType': 'SameLocUncued'}, {'CueType': 'Unilateral', 'TestLoc': 'uncued', 'TestAns': 'same', 'ProbeNum': 'same', 'ProbeType': 'SameLocUncued'}, {'CueType': 'Unilateral', 'TestLoc': 'uncued', 'TestAns': 'same', 'ProbeNum': 'same', 'ProbeType': 'SameLocUncued'}, {'CueType': 'Unilateral', 'TestLoc': 'uncued', 'TestAns': 'same', 'ProbeNum': 'same', 'ProbeType': 'SameLocUncued'}, {'CueType': 'Unilateral', 'TestLoc': 'uncued', 'TestAns': 'same', 'ProbeNum': 'same', 'ProbeType': 'SameLocUncued'}, {'CueType': 'Unilateral', 'TestLoc': 'uncued', 'TestAns': 'same', 'ProbeNum': 'same', 'ProbeType': 'SameLocUncued'}, {'CueType': 'Unilateral', 'TestLoc': 'uncued', 'TestAns': 'same', 'ProbeNum': 'same', 'ProbeType': 'SameLocUncued'}, {'CueType': 'Unilateral', 'TestLoc': 'uncued', 'TestAns': 'same', 'ProbeNum': 'same', 'ProbeType': 'SameLocUncued'}, {'CueType': 'Unilateral', 'TestLoc': 'uncued', 'TestAns': 'same', 'ProbeNum': 'same', 'ProbeType': 'SameLocUncued'}, {'CueType': 'Unilateral', 'TestLoc': 'uncued', 'TestAns': 'same', 'ProbeNum': 'same', 'ProbeType': 'SameLocUncued'}, {'CueType': 'Unilateral', 'TestLoc': 'uncued', 'TestAns': 'same', 'ProbeNum': 'same', 'ProbeType': 'SameLocUncued'}, {'CueType': 'Unilateral', 'TestLoc': 'uncued', 'TestAns': 'same', 'ProbeNum': 'same', 'ProbeType': 'SameLocUncued'}, {'CueType': 'Unilateral', 'TestLoc': 'uncued', 'TestAns': 'same', 'ProbeNum': 'same', 'ProbeType': 'SameLocUncued'}, {'CueType': 'Unilateral', 'TestLoc': 'uncued', 'TestAns': 'same', 'ProbeNum': 'same', 'ProbeType': 'SameLocUncued'}, {'CueType': 'Unilateral', 'TestLoc': 'uncued', 'TestAns': 'same', 'ProbeNum': 'same', 'ProbeType': 'SameLocUncued'}, {'CueType': 'Unilateral', 'TestLoc': 'uncued', 'TestAns': 'same', 'ProbeNum': 'same', 'ProbeType': 'SameLocUncued'}, {'CueType': 'Unilateral', 'TestLoc': 'uncued', 'TestAns': 'same', 'ProbeNum': 'same', 'ProbeType': 'SameLocUncued'}, {'CueType': 'Unilateral', 'TestLoc': 'uncued', 'TestAns': 'same', 'ProbeNum': 'same', 'ProbeType': 'SameLocUncued'}, {'CueType': 'Unilateral', 'TestLoc': 'uncued', 'TestAns': 'same', 'ProbeNum': 'same', 'ProbeType': 'SameLocUncued'}, {'CueType': 'Unilateral', 'TestLoc': 'uncued', 'TestAns': 'same', 'ProbeNum': 'same', 'ProbeType': 'SameLocUncued'}, {'CueType': 'Unilateral', 'TestLoc': 'uncued', 'TestAns': 'same', 'ProbeNum': 'same', 'ProbeType': 'SameLocUncued'}, {'CueType': 'Unilateral', 'TestLoc': 'uncued', 'TestAns': 'same', 'ProbeNum': 'same', 'ProbeType': 'SameLocUncued'}, {'CueType': 'Unilateral', 'TestLoc': 'uncued', 'TestAns': 'same', 'ProbeNum': 'same', 'ProbeType': 'SameLocUncued'}, {'CueType': 'Unilateral', 'TestLoc': 'uncued', 'TestAns': 'same', 'ProbeNum': 'same', 'ProbeType': 'SameLocUncued'}, {'CueType': 'Unilateral', 'TestLoc': 'uncued', 'TestAns': 'same', 'ProbeNum': 'same', 'ProbeType': 'SameLocUncued'}, {'CueType': 'Unilateral', 'TestLoc': 'uncued', 'TestAns': 'same', 'ProbeNum': 'same', 'ProbeType': 'SameLocUncued'}, {'CueType': 'Unilateral', 'TestLoc': 'uncued', 'TestAns': 'same', 'ProbeNum': 'same', 'ProbeType': 'SameLocUncued'}, {'CueType': 'Unilateral', 'TestLoc': 'uncued', 'TestAns': 'same', 'ProbeNum': 'same', 'ProbeType': 'SameLocUncued'}, {'CueType': 'Bilateral', 'TestLoc': 'cued', 'TestAns': 'diff', 'ProbeNum': 'two', 'ProbeType': 'DiffLocCued'}, {'CueType': 'Bilateral', 'TestLoc': 'cued', 'TestAns': 'diff', 'ProbeNum': 'two', 'ProbeType': 'DiffLocCued'}, {'CueType': 'Bilateral', 'TestLoc': 'cued', 'TestAns': 'diff', 'ProbeNum': 'two', 'ProbeType': 'DiffLocCued'}, {'CueType': 'Bilateral', 'TestLoc': 'cued', 'TestAns': 'diff', 'ProbeNum': 'two', 'ProbeType': 'DiffLocCued'}, {'CueType': 'Bilateral', 'TestLoc': 'cued', 'TestAns': 'diff', 'ProbeNum': 'two', 'ProbeType': 'DiffLocCued'}, {'CueType': 'Bilateral', 'TestLoc': 'cued', 'TestAns': 'diff', 'ProbeNum': 'two', 'ProbeType': 'DiffLocCued'}, {'CueType': 'Bilateral', 'TestLoc': 'cued', 'TestAns': 'diff', 'ProbeNum': 'two', 'ProbeType': 'DiffLocUncued'}, {'CueType': 'Bilateral', 'TestLoc': 'cued', 'TestAns': 'diff', 'ProbeNum': 'two', 'ProbeType': 'DiffLocUncued'}, {'CueType': 'Bilateral', 'TestLoc': 'cued', 'TestAns': 'diff', 'ProbeNum': 'two', 'ProbeType': 'DiffLocUncued'}, {'CueType': 'Bilateral', 'TestLoc': 'cued', 'TestAns': 'diff', 'ProbeNum': 'two', 'ProbeType': 'DiffLocUncued'}, {'CueType': 'Bilateral', 'TestLoc': 'cued', 'TestAns': 'diff', 'ProbeNum': 'two', 'ProbeType': 'DiffLocUncued'}, {'CueType': 'Bilateral', 'TestLoc': 'cued', 'TestAns': 'diff', 'ProbeNum': 'two', 'ProbeType': 'DiffLocUncued'}, {'CueType': 'Bilateral', 'TestLoc': 'cued', 'TestAns': 'diff', 'ProbeNum': 'one', 'ProbeType': 'SameLocCN'}, {'CueType': 'Bilateral', 'TestLoc': 'cued', 'TestAns': 'diff', 'ProbeNum': 'one', 'ProbeType': 'SameLocCN'}, {'CueType': 'Bilateral', 'TestLoc': 'cued', 'TestAns': 'diff', 'ProbeNum': 'one', 'ProbeType': 'SameLocCN'}, {'CueType': 'Bilateral', 'TestLoc': 'cued', 'TestAns': 'diff', 'ProbeNum': 'one', 'ProbeType': 'SameLocCN'}, {'CueType': 'Bilateral', 'TestLoc': 'cued', 'TestAns': 'diff', 'ProbeNum': 'one', 'ProbeType': 'DiffLocCN'}, {'CueType': 'Bilateral', 'TestLoc': 'cued', 'TestAns': 'diff', 'ProbeNum': 'one', 'ProbeType': 'DiffLocCN'}, {'CueType': 'Bilateral', 'TestLoc': 'cued', 'TestAns': 'diff', 'ProbeNum': 'one', 'ProbeType': 'DiffLocCN'}, {'CueType': 'Bilateral', 'TestLoc': 'cued', 'TestAns': 'diff', 'ProbeNum': 'one', 'ProbeType': 'DiffLocCN'}, {'CueType': 'Bilateral', 'TestLoc': 'cued', 'TestAns': 'diff', 'ProbeNum': 'one', 'ProbeType': 'DiffLocUN'}, {'CueType': 'Bilateral', 'TestLoc': 'cued', 'TestAns': 'diff', 'ProbeNum': 'one', 'ProbeType': 'DiffLocUN'}, {'CueType': 'Bilateral', 'TestLoc': 'cued', 'TestAns': 'diff', 'ProbeNum': 'one', 'ProbeType': 'DiffLocUN'}, {'CueType': 'Bilateral', 'TestLoc': 'cued', 'TestAns': 'diff', 'ProbeNum': 'one', 'ProbeType': 'DiffLocUN'}, {'CueType': 'Bilateral', 'TestLoc': 'cued', 'TestAns': 'diff', 'ProbeNum': 'zero', 'ProbeType': 'NN'}, {'CueType': 'Bilateral', 'TestLoc': 'cued', 'TestAns': 'diff', 'ProbeNum': 'zero', 'ProbeType': 'NN'}, {'CueType': 'Bilateral', 'TestLoc': 'cued', 'TestAns': 'diff', 'ProbeNum': 'zero', 'ProbeType': 'NN'}, {'CueType': 'Bilateral', 'TestLoc': 'cued', 'TestAns': 'diff', 'ProbeNum': 'zero', 'ProbeType': 'NN'}, {'CueType': 'Bilateral', 'TestLoc': 'cued', 'TestAns': 'diff', 'ProbeNum': 'zero', 'ProbeType': 'NN'}, {'CueType': 'Bilateral', 'TestLoc': 'cued', 'TestAns': 'diff', 'ProbeNum': 'zero', 'ProbeType': 'NN'}, {'CueType': 'Bilateral', 'TestLoc': 'cued', 'TestAns': 'diff', 'ProbeNum': 'zero', 'ProbeType': 'NN'}, {'CueType': 'Bilateral', 'TestLoc': 'cued', 'TestAns': 'diff', 'ProbeNum': 'zero', 'ProbeType': 'NN'}, {'CueType': 'Bilateral', 'TestLoc': 'cued', 'TestAns': 'diff', 'ProbeNum': 'zero', 'ProbeType': 'NN'}, {'CueType': 'Bilateral', 'TestLoc': 'cued', 'TestAns': 'diff', 'ProbeNum': 'zero', 'ProbeType': 'NN'}, {'CueType': 'Bilateral', 'TestLoc': 'cued', 'TestAns': 'diff', 'ProbeNum': 'zero', 'ProbeType': 'NN'}, {'CueType': 'Bilateral', 'TestLoc': 'cued', 'TestAns': 'diff', 'ProbeNum': 'zero', 'ProbeType': 'NN'}, {'CueType': 'Bilateral', 'TestLoc': 'cued', 'TestAns': 'same', 'ProbeNum': 'same', 'ProbeType': 'SameLocCued'}, {'CueType': 'Bilateral', 'TestLoc': 'cued', 'TestAns': 'same', 'ProbeNum': 'same', 'ProbeType': 'SameLocCued'}, {'CueType': 'Bilateral', 'TestLoc': 'cued', 'TestAns': 'same', 'ProbeNum': 'same', 'ProbeType': 'SameLocCued'}, {'CueType': 'Bilateral', 'TestLoc': 'cued', 'TestAns': 'same', 'ProbeNum': 'same', 'ProbeType': 'SameLocCued'}, {'CueType': 'Bilateral', 'TestLoc': 'cued', 'TestAns': 'same', 'ProbeNum': 'same', 'ProbeType': 'SameLocCued'}, {'CueType': 'Bilateral', 'TestLoc': 'cued', 'TestAns': 'same', 'ProbeNum': 'same', 'ProbeType': 'SameLocCued'}, {'CueType': 'Bilateral', 'TestLoc': 'cued', 'TestAns': 'same', 'ProbeNum': 'same', 'ProbeType': 'SameLocCued'}, {'CueType': 'Bilateral', 'TestLoc': 'cued', 'TestAns': 'same', 'ProbeNum': 'same', 'ProbeType': 'SameLocCued'}, {'CueType': 'Bilateral', 'TestLoc': 'cued', 'TestAns': 'same', 'ProbeNum': 'same', 'ProbeType': 'SameLocCued'}, {'CueType': 'Bilateral', 'TestLoc': 'cued', 'TestAns': 'same', 'ProbeNum': 'same', 'ProbeType': 'SameLocCued'}, {'CueType': 'Bilateral', 'TestLoc': 'cued', 'TestAns': 'same', 'ProbeNum': 'same', 'ProbeType': 'SameLocCued'}, {'CueType': 'Bilateral', 'TestLoc': 'cued', 'TestAns': 'same', 'ProbeNum': 'same', 'ProbeType': 'SameLocCued'}, {'CueType': 'Bilateral', 'TestLoc': 'cued', 'TestAns': 'same', 'ProbeNum': 'same', 'ProbeType': 'SameLocCued'}, {'CueType': 'Bilateral', 'TestLoc': 'cued', 'TestAns': 'same', 'ProbeNum': 'same', 'ProbeType': 'SameLocCued'}, {'CueType': 'Bilateral', 'TestLoc': 'cued', 'TestAns': 'same', 'ProbeNum': 'same', 'ProbeType': 'SameLocCued'}, {'CueType': 'Bilateral', 'TestLoc': 'cued', 'TestAns': 'same', 'ProbeNum': 'same', 'ProbeType': 'SameLocCued'}, {'CueType': 'Bilateral', 'TestLoc': 'cued', 'TestAns': 'same', 'ProbeNum': 'same', 'ProbeType': 'SameLocCued'}, {'CueType': 'Bilateral', 'TestLoc': 'cued', 'TestAns': 'same', 'ProbeNum': 'same', 'ProbeType': 'SameLocCued'}, {'CueType': 'Bilateral', 'TestLoc': 'cued', 'TestAns': 'same', 'ProbeNum': 'same', 'ProbeType': 'SameLocCued'}, {'CueType': 'Bilateral', 'TestLoc': 'cued', 'TestAns': 'same', 'ProbeNum': 'same', 'ProbeType': 'SameLocCued'}, {'CueType': 'Bilateral', 'TestLoc': 'cued', 'TestAns': 'same', 'ProbeNum': 'same', 'ProbeType': 'SameLocCued'}, {'CueType': 'Bilateral', 'TestLoc': 'cued', 'TestAns': 'same', 'ProbeNum': 'same', 'ProbeType': 'SameLocCued'}, {'CueType': 'Bilateral', 'TestLoc': 'cued', 'TestAns': 'same', 'ProbeNum': 'same', 'ProbeType': 'SameLocCued'}, {'CueType': 'Bilateral', 'TestLoc': 'cued', 'TestAns': 'same', 'ProbeNum': 'same', 'ProbeType': 'SameLocCued'}, {'CueType': 'Bilateral', 'TestLoc': 'cued', 'TestAns': 'same', 'ProbeNum': 'same', 'ProbeType': 'SameLocCued'}, {'CueType': 'Bilateral', 'TestLoc': 'cued', 'TestAns': 'same', 'ProbeNum': 'same', 'ProbeType': 'SameLocCued'}, {'CueType': 'Bilateral', 'TestLoc': 'cued', 'TestAns': 'same', 'ProbeNum': 'same', 'ProbeType': 'SameLocCued'}, {'CueType': 'Bilateral', 'TestLoc': 'cued', 'TestAns': 'same', 'ProbeNum': 'same', 'ProbeType': 'SameLocCued'}, {'CueType': 'Bilateral', 'TestLoc': 'cued', 'TestAns': 'same', 'ProbeNum': 'same', 'ProbeType': 'SameLocCued'}, {'CueType': 'Bilateral', 'TestLoc': 'cued', 'TestAns': 'same', 'ProbeNum': 'same', 'ProbeType': 'SameLocCued'}, {'CueType': 'Bilateral', 'TestLoc': 'cued', 'TestAns': 'same', 'ProbeNum': 'same', 'ProbeType': 'SameLocCued'}, {'CueType': 'Bilateral', 'TestLoc': 'cued', 'TestAns': 'same', 'ProbeNum': 'same', 'ProbeType': 'SameLocCued'}, {'CueType': 'Bilateral', 'TestLoc': 'cued', 'TestAns': 'same', 'ProbeNum': 'same', 'ProbeType': 'SameLocCued'}, {'CueType': 'Bilateral', 'TestLoc': 'cued', 'TestAns': 'same', 'ProbeNum': 'same', 'ProbeType': 'SameLocCued'}, {'CueType': 'Bilateral', 'TestLoc': 'cued', 'TestAns': 'same', 'ProbeNum': 'same', 'ProbeType': 'SameLocCued'}, {'CueType': 'Bilateral', 'TestLoc': 'cued', 'TestAns': 'same', 'ProbeNum': 'same', 'ProbeType': 'SameLocCued'}, {'CueType': 'Bilateral', 'TestLoc': 'uncued', 'TestAns': 'diff', 'ProbeNum': 'two', 'ProbeType': 'DiffLocCued'}, {'CueType': 'Bilateral', 'TestLoc': 'uncued', 'TestAns': 'diff', 'ProbeNum': 'two', 'ProbeType': 'DiffLocCued'}, {'CueType': 'Bilateral', 'TestLoc': 'uncued', 'TestAns': 'diff', 'ProbeNum': 'two', 'ProbeType': 'DiffLocCued'}, {'CueType': 'Bilateral', 'TestLoc': 'uncued', 'TestAns': 'diff', 'ProbeNum': 'two', 'ProbeType': 'DiffLocCued'}, {'CueType': 'Bilateral', 'TestLoc': 'uncued', 'TestAns': 'diff', 'ProbeNum': 'two', 'ProbeType': 'DiffLocCued'}, {'CueType': 'Bilateral', 'TestLoc': 'uncued', 'TestAns': 'diff', 'ProbeNum': 'two', 'ProbeType': 'DiffLocCued'}, {'CueType': 'Bilateral', 'TestLoc': 'uncued', 'TestAns': 'diff', 'ProbeNum': 'two', 'ProbeType': 'DiffLocUncued'}, {'CueType': 'Bilateral', 'TestLoc': 'uncued', 'TestAns': 'diff', 'ProbeNum': 'two', 'ProbeType': 'DiffLocUncued'}, {'CueType': 'Bilateral', 'TestLoc': 'uncued', 'TestAns': 'diff', 'ProbeNum': 'two', 'ProbeType': 'DiffLocUncued'}, {'CueType': 'Bilateral', 'TestLoc': 'uncued', 'TestAns': 'diff', 'ProbeNum': 'two', 'ProbeType': 'DiffLocUncued'}, {'CueType': 'Bilateral', 'TestLoc': 'uncued', 'TestAns': 'diff', 'ProbeNum': 'two', 'ProbeType': 'DiffLocUncued'}, {'CueType': 'Bilateral', 'TestLoc': 'uncued', 'TestAns': 'diff', 'ProbeNum': 'two', 'ProbeType': 'DiffLocUncued'}, {'CueType': 'Bilateral', 'TestLoc': 'uncued', 'TestAns': 'diff', 'ProbeNum': 'one', 'ProbeType': 'DiffLocCN'}, {'CueType': 'Bilateral', 'TestLoc': 'uncued', 'TestAns': 'diff', 'ProbeNum': 'one', 'ProbeType': 'DiffLocCN'}, {'CueType': 'Bilateral', 'TestLoc': 'uncued', 'TestAns': 'diff', 'ProbeNum': 'one', 'ProbeType': 'DiffLocCN'}, {'CueType': 'Bilateral', 'TestLoc': 'uncued', 'TestAns': 'diff', 'ProbeNum': 'one', 'ProbeType': 'DiffLocCN'}, {'CueType': 'Bilateral', 'TestLoc': 'uncued', 'TestAns': 'diff', 'ProbeNum': 'one', 'ProbeType': 'SameLocUN'}, {'CueType': 'Bilateral', 'TestLoc': 'uncued', 'TestAns': 'diff', 'ProbeNum': 'one', 'ProbeType': 'SameLocUN'}, {'CueType': 'Bilateral', 'TestLoc': 'uncued', 'TestAns': 'diff', 'ProbeNum': 'one', 'ProbeType': 'SameLocUN'}, {'CueType': 'Bilateral', 'TestLoc': 'uncued', 'TestAns': 'diff', 'ProbeNum': 'one', 'ProbeType': 'SameLocUN'}, {'CueType': 'Bilateral', 'TestLoc': 'uncued', 'TestAns': 'diff', 'ProbeNum': 'one', 'ProbeType': 'DiffLocUN'}, {'CueType': 'Bilateral', 'TestLoc': 'uncued', 'TestAns': 'diff', 'ProbeNum': 'one', 'ProbeType': 'DiffLocUN'}, {'CueType': 'Bilateral', 'TestLoc': 'uncued', 'TestAns': 'diff', 'ProbeNum': 'one', 'ProbeType': 'DiffLocUN'}, {'CueType': 'Bilateral', 'TestLoc': 'uncued', 'TestAns': 'diff', 'ProbeNum': 'one', 'ProbeType': 'DiffLocUN'}, {'CueType': 'Bilateral', 'TestLoc': 'uncued', 'TestAns': 'diff', 'ProbeNum': 'zero', 'ProbeType': 'NN'}, {'CueType': 'Bilateral', 'TestLoc': 'uncued', 'TestAns': 'diff', 'ProbeNum': 'zero', 'ProbeType': 'NN'}, {'CueType': 'Bilateral', 'TestLoc': 'uncued', 'TestAns': 'diff', 'ProbeNum': 'zero', 'ProbeType': 'NN'}, {'CueType': 'Bilateral', 'TestLoc': 'uncued', 'TestAns': 'diff', 'ProbeNum': 'zero', 'ProbeType': 'NN'}, {'CueType': 'Bilateral', 'TestLoc': 'uncued', 'TestAns': 'diff', 'ProbeNum': 'zero', 'ProbeType': 'NN'}, {'CueType': 'Bilateral', 'TestLoc': 'uncued', 'TestAns': 'diff', 'ProbeNum': 'zero', 'ProbeType': 'NN'}, {'CueType': 'Bilateral', 'TestLoc': 'uncued', 'TestAns': 'diff', 'ProbeNum': 'zero', 'ProbeType': 'NN'}, {'CueType': 'Bilateral', 'TestLoc': 'uncued', 'TestAns': 'diff', 'ProbeNum': 'zero', 'ProbeType': 'NN'}, {'CueType': 'Bilateral', 'TestLoc': 'uncued', 'TestAns': 'diff', 'ProbeNum': 'zero', 'ProbeType': 'NN'}, {'CueType': 'Bilateral', 'TestLoc': 'uncued', 'TestAns': 'diff', 'ProbeNum': 'zero', 'ProbeType': 'NN'}, {'CueType': 'Bilateral', 'TestLoc': 'uncued', 'TestAns': 'diff', 'ProbeNum': 'zero', 'ProbeType': 'NN'}, {'CueType': 'Bilateral', 'TestLoc': 'uncued', 'TestAns': 'diff', 'ProbeNum': 'zero', 'ProbeType': 'NN'}, {'CueType': 'Bilateral', 'TestLoc': 'uncued', 'TestAns': 'same', 'ProbeNum': 'same', 'ProbeType': 'SameLocUncued'}, {'CueType': 'Bilateral', 'TestLoc': 'uncued', 'TestAns': 'same', 'ProbeNum': 'same', 'ProbeType': 'SameLocUncued'}, {'CueType': 'Bilateral', 'TestLoc': 'uncued', 'TestAns': 'same', 'ProbeNum': 'same', 'ProbeType': 'SameLocUncued'}, {'CueType': 'Bilateral', 'TestLoc': 'uncued', 'TestAns': 'same', 'ProbeNum': 'same', 'ProbeType': 'SameLocUncued'}, {'CueType': 'Bilateral', 'TestLoc': 'uncued', 'TestAns': 'same', 'ProbeNum': 'same', 'ProbeType': 'SameLocUncued'}, {'CueType': 'Bilateral', 'TestLoc': 'uncued', 'TestAns': 'same', 'ProbeNum': 'same', 'ProbeType': 'SameLocUncued'}, {'CueType': 'Bilateral', 'TestLoc': 'uncued', 'TestAns': 'same', 'ProbeNum': 'same', 'ProbeType': 'SameLocUncued'}, {'CueType': 'Bilateral', 'TestLoc': 'uncued', 'TestAns': 'same', 'ProbeNum': 'same', 'ProbeType': 'SameLocUncued'}, {'CueType': 'Bilateral', 'TestLoc': 'uncued', 'TestAns': 'same', 'ProbeNum': 'same', 'ProbeType': 'SameLocUncued'}, {'CueType': 'Bilateral', 'TestLoc': 'uncued', 'TestAns': 'same', 'ProbeNum': 'same', 'ProbeType': 'SameLocUncued'}, {'CueType': 'Bilateral', 'TestLoc': 'uncued', 'TestAns': 'same', 'ProbeNum': 'same', 'ProbeType': 'SameLocUncued'}, {'CueType': 'Bilateral', 'TestLoc': 'uncued', 'TestAns': 'same', 'ProbeNum': 'same', 'ProbeType': 'SameLocUncued'}, {'CueType': 'Bilateral', 'TestLoc': 'uncued', 'TestAns': 'same', 'ProbeNum': 'same', 'ProbeType': 'SameLocUncued'}, {'CueType': 'Bilateral', 'TestLoc': 'uncued', 'TestAns': 'same', 'ProbeNum': 'same', 'ProbeType': 'SameLocUncued'}, {'CueType': 'Bilateral', 'TestLoc': 'uncued', 'TestAns': 'same', 'ProbeNum': 'same', 'ProbeType': 'SameLocUncued'}, {'CueType': 'Bilateral', 'TestLoc': 'uncued', 'TestAns': 'same', 'ProbeNum': 'same', 'ProbeType': 'SameLocUncued'}, {'CueType': 'Bilateral', 'TestLoc': 'uncued', 'TestAns': 'same', 'ProbeNum': 'same', 'ProbeType': 'SameLocUncued'}, {'CueType': 'Bilateral', 'TestLoc': 'uncued', 'TestAns': 'same', 'ProbeNum': 'same', 'ProbeType': 'SameLocUncued'}, {'CueType': 'Bilateral', 'TestLoc': 'uncued', 'TestAns': 'same', 'ProbeNum': 'same', 'ProbeType': 'SameLocUncued'}, {'CueType': 'Bilateral', 'TestLoc': 'uncued', 'TestAns': 'same', 'ProbeNum': 'same', 'ProbeType': 'SameLocUncued'}, {'CueType': 'Bilateral', 'TestLoc': 'uncued', 'TestAns': 'same', 'ProbeNum': 'same', 'ProbeType': 'SameLocUncued'}, {'CueType': 'Bilateral', 'TestLoc': 'uncued', 'TestAns': 'same', 'ProbeNum': 'same', 'ProbeType': 'SameLocUncued'}, {'CueType': 'Bilateral', 'TestLoc': 'uncued', 'TestAns': 'same', 'ProbeNum': 'same', 'ProbeType': 'SameLocUncued'}, {'CueType': 'Bilateral', 'TestLoc': 'uncued', 'TestAns': 'same', 'ProbeNum': 'same', 'ProbeType': 'SameLocUncued'}, {'CueType': 'Bilateral', 'TestLoc': 'uncued', 'TestAns': 'same', 'ProbeNum': 'same', 'ProbeType': 'SameLocUncued'}, {'CueType': 'Bilateral', 'TestLoc': 'uncued', 'TestAns': 'same', 'ProbeNum': 'same', 'ProbeType': 'SameLocUncued'}, {'CueType': 'Bilateral', 'TestLoc': 'uncued', 'TestAns': 'same', 'ProbeNum': 'same', 'ProbeType': 'SameLocUncued'}, {'CueType': 'Bilateral', 'TestLoc': 'uncued', 'TestAns': 'same', 'ProbeNum': 'same', 'ProbeType': 'SameLocUncued'}, {'CueType': 'Bilateral', 'TestLoc': 'uncued', 'TestAns': 'same', 'ProbeNum': 'same', 'ProbeType': 'SameLocUncued'}, {'CueType': 'Bilateral', 'TestLoc': 'uncued', 'TestAns': 'same', 'ProbeNum': 'same', 'ProbeType': 'SameLocUncued'}, {'CueType': 'Bilateral', 'TestLoc': 'uncued', 'TestAns': 'same', 'ProbeNum': 'same', 'ProbeType': 'SameLocUncued'}, {'CueType': 'Bilateral', 'TestLoc': 'uncued', 'TestAns': 'same', 'ProbeNum': 'same', 'ProbeType': 'SameLocUncued'}, {'CueType': 'Bilateral', 'TestLoc': 'uncued', 'TestAns': 'same', 'ProbeNum': 'same', 'ProbeType': 'SameLocUncued'}, {'CueType': 'Bilateral', 'TestLoc': 'uncued', 'TestAns': 'same', 'ProbeNum': 'same', 'ProbeType': 'SameLocUncued'}, {'CueType': 'Bilateral', 'TestLoc': 'uncued', 'TestAns': 'same', 'ProbeNum': 'same', 'ProbeType': 'SameLocUncued'}, {'CueType': 'Bilateral', 'TestLoc': 'uncued', 'TestAns': 'same', 'ProbeNum': 'same', 'ProbeType': 'SameLocUncued'}, {'CueType': 'Diagonal', 'TestLoc': 'cued', 'TestAns': 'diff', 'ProbeNum': 'two', 'ProbeType': 'DiffLocCued'}, {'CueType': 'Diagonal', 'TestLoc': 'cued', 'TestAns': 'diff', 'ProbeNum': 'two', 'ProbeType': 'DiffLocCued'}, {'CueType': 'Diagonal', 'TestLoc': 'cued', 'TestAns': 'diff', 'ProbeNum': 'two', 'ProbeType': 'DiffLocCued'}, {'CueType': 'Diagonal', 'TestLoc': 'cued', 'TestAns': 'diff', 'ProbeNum': 'two', 'ProbeType': 'DiffLocCued'}, {'CueType': 'Diagonal', 'TestLoc': 'cued', 'TestAns': 'diff', 'ProbeNum': 'two', 'ProbeType': 'DiffLocCued'}, {'CueType': 'Diagonal', 'TestLoc': 'cued', 'TestAns': 'diff', 'ProbeNum': 'two', 'ProbeType': 'DiffLocCued'}, {'CueType': 'Diagonal', 'TestLoc': 'cued', 'TestAns': 'diff', 'ProbeNum': 'two', 'ProbeType': 'DiffLocUncued'}, {'CueType': 'Diagonal', 'TestLoc': 'cued', 'TestAns': 'diff', 'ProbeNum': 'two', 'ProbeType': 'DiffLocUncued'}, {'CueType': 'Diagonal', 'TestLoc': 'cued', 'TestAns': 'diff', 'ProbeNum': 'two', 'ProbeType': 'DiffLocUncued'}, {'CueType': 'Diagonal', 'TestLoc': 'cued', 'TestAns': 'diff', 'ProbeNum': 'two', 'ProbeType': 'DiffLocUncued'}, {'CueType': 'Diagonal', 'TestLoc': 'cued', 'TestAns': 'diff', 'ProbeNum': 'two', 'ProbeType': 'DiffLocUncued'}, {'CueType': 'Diagonal', 'TestLoc': 'cued', 'TestAns': 'diff', 'ProbeNum': 'two', 'ProbeType': 'DiffLocUncued'}, {'CueType': 'Diagonal', 'TestLoc': 'cued', 'TestAns': 'diff', 'ProbeNum': 'one', 'ProbeType': 'SameLocCN'}, {'CueType': 'Diagonal', 'TestLoc': 'cued', 'TestAns': 'diff', 'ProbeNum': 'one', 'ProbeType': 'SameLocCN'}, {'CueType': 'Diagonal', 'TestLoc': 'cued', 'TestAns': 'diff', 'ProbeNum': 'one', 'ProbeType': 'SameLocCN'}, {'CueType': 'Diagonal', 'TestLoc': 'cued', 'TestAns': 'diff', 'ProbeNum': 'one', 'ProbeType': 'SameLocCN'}, {'CueType': 'Diagonal', 'TestLoc': 'cued', 'TestAns': 'diff', 'ProbeNum': 'one', 'ProbeType': 'DiffLocCN'}, {'CueType': 'Diagonal', 'TestLoc': 'cued', 'TestAns': 'diff', 'ProbeNum': 'one', 'ProbeType': 'DiffLocCN'}, {'CueType': 'Diagonal', 'TestLoc': 'cued', 'TestAns': 'diff', 'ProbeNum': 'one', 'ProbeType': 'DiffLocCN'}, {'CueType': 'Diagonal', 'TestLoc': 'cued', 'TestAns': 'diff', 'ProbeNum': 'one', 'ProbeType': 'DiffLocCN'}, {'CueType': 'Diagonal', 'TestLoc': 'cued', 'TestAns': 'diff', 'ProbeNum': 'one', 'ProbeType': 'DiffLocUN'}, {'CueType': 'Diagonal', 'TestLoc': 'cued', 'TestAns': 'diff', 'ProbeNum': 'one', 'ProbeType': 'DiffLocUN'}, {'CueType': 'Diagonal', 'TestLoc': 'cued', 'TestAns': 'diff', 'ProbeNum': 'one', 'ProbeType': 'DiffLocUN'}, {'CueType': 'Diagonal', 'TestLoc': 'cued', 'TestAns': 'diff', 'ProbeNum': 'one', 'ProbeType': 'DiffLocUN'}, {'CueType': 'Diagonal', 'TestLoc': 'cued', 'TestAns': 'diff', 'ProbeNum': 'zero', 'ProbeType': 'NN'}, {'CueType': 'Diagonal', 'TestLoc': 'cued', 'TestAns': 'diff', 'ProbeNum': 'zero', 'ProbeType': 'NN'}, {'CueType': 'Diagonal', 'TestLoc': 'cued', 'TestAns': 'diff', 'ProbeNum': 'zero', 'ProbeType': 'NN'}, {'CueType': 'Diagonal', 'TestLoc': 'cued', 'TestAns': 'diff', 'ProbeNum': 'zero', 'ProbeType': 'NN'}, {'CueType': 'Diagonal', 'TestLoc': 'cued', 'TestAns': 'diff', 'ProbeNum': 'zero', 'ProbeType': 'NN'}, {'CueType': 'Diagonal', 'TestLoc': 'cued', 'TestAns': 'diff', 'ProbeNum': 'zero', 'ProbeType': 'NN'}, {'CueType': 'Diagonal', 'TestLoc': 'cued', 'TestAns': 'diff', 'ProbeNum': 'zero', 'ProbeType': 'NN'}, {'CueType': 'Diagonal', 'TestLoc': 'cued', 'TestAns': 'diff', 'ProbeNum': 'zero', 'ProbeType': 'NN'}, {'CueType': 'Diagonal', 'TestLoc': 'cued', 'TestAns': 'diff', 'ProbeNum': 'zero', 'ProbeType': 'NN'}, {'CueType': 'Diagonal', 'TestLoc': 'cued', 'TestAns': 'diff', 'ProbeNum': 'zero', 'ProbeType': 'NN'}, {'CueType': 'Diagonal', 'TestLoc': 'cued', 'TestAns': 'diff', 'ProbeNum': 'zero', 'ProbeType': 'NN'}, {'CueType': 'Diagonal', 'TestLoc': 'cued', 'TestAns': 'diff', 'ProbeNum': 'zero', 'ProbeType': 'NN'}, {'CueType': 'Diagonal', 'TestLoc': 'cued', 'TestAns': 'same', 'ProbeNum': 'same', 'ProbeType': 'SameLocCued'}, {'CueType': 'Diagonal', 'TestLoc': 'cued', 'TestAns': 'same', 'ProbeNum': 'same', 'ProbeType': 'SameLocCued'}, {'CueType': 'Diagonal', 'TestLoc': 'cued', 'TestAns': 'same', 'ProbeNum': 'same', 'ProbeType': 'SameLocCued'}, {'CueType': 'Diagonal', 'TestLoc': 'cued', 'TestAns': 'same', 'ProbeNum': 'same', 'ProbeType': 'SameLocCued'}, {'CueType': 'Diagonal', 'TestLoc': 'cued', 'TestAns': 'same', 'ProbeNum': 'same', 'ProbeType': 'SameLocCued'}, {'CueType': 'Diagonal', 'TestLoc': 'cued', 'TestAns': 'same', 'ProbeNum': 'same', 'ProbeType': 'SameLocCued'}, {'CueType': 'Diagonal', 'TestLoc': 'cued', 'TestAns': 'same', 'ProbeNum': 'same', 'ProbeType': 'SameLocCued'}, {'CueType': 'Diagonal', 'TestLoc': 'cued', 'TestAns': 'same', 'ProbeNum': 'same', 'ProbeType': 'SameLocCued'}, {'CueType': 'Diagonal', 'TestLoc': 'cued', 'TestAns': 'same', 'ProbeNum': 'same', 'ProbeType': 'SameLocCued'}, {'CueType': 'Diagonal', 'TestLoc': 'cued', 'TestAns': 'same', 'ProbeNum': 'same', 'ProbeType': 'SameLocCued'}, {'CueType': 'Diagonal', 'TestLoc': 'cued', 'TestAns': 'same', 'ProbeNum': 'same', 'ProbeType': 'SameLocCued'}, {'CueType': 'Diagonal', 'TestLoc': 'cued', 'TestAns': 'same', 'ProbeNum': 'same', 'ProbeType': 'SameLocCued'}, {'CueType': 'Diagonal', 'TestLoc': 'cued', 'TestAns': 'same', 'ProbeNum': 'same', 'ProbeType': 'SameLocCued'}, {'CueType': 'Diagonal', 'TestLoc': 'cued', 'TestAns': 'same', 'ProbeNum': 'same', 'ProbeType': 'SameLocCued'}, {'CueType': 'Diagonal', 'TestLoc': 'cued', 'TestAns': 'same', 'ProbeNum': 'same', 'ProbeType': 'SameLocCued'}, {'CueType': 'Diagonal', 'TestLoc': 'cued', 'TestAns': 'same', 'ProbeNum': 'same', 'ProbeType': 'SameLocCued'}, {'CueType': 'Diagonal', 'TestLoc': 'cued', 'TestAns': 'same', 'ProbeNum': 'same', 'ProbeType': 'SameLocCued'}, {'CueType': 'Diagonal', 'TestLoc': 'cued', 'TestAns': 'same', 'ProbeNum': 'same', 'ProbeType': 'SameLocCued'}, {'CueType': 'Diagonal', 'TestLoc': 'cued', 'TestAns': 'same', 'ProbeNum': 'same', 'ProbeType': 'SameLocCued'}, {'CueType': 'Diagonal', 'TestLoc': 'cued', 'TestAns': 'same', 'ProbeNum': 'same', 'ProbeType': 'SameLocCued'}, {'CueType': 'Diagonal', 'TestLoc': 'cued', 'TestAns': 'same', 'ProbeNum': 'same', 'ProbeType': 'SameLocCued'}, {'CueType': 'Diagonal', 'TestLoc': 'cued', 'TestAns': 'same', 'ProbeNum': 'same', 'ProbeType': 'SameLocCued'}, {'CueType': 'Diagonal', 'TestLoc': 'cued', 'TestAns': 'same', 'ProbeNum': 'same', 'ProbeType': 'SameLocCued'}, {'CueType': 'Diagonal', 'TestLoc': 'cued', 'TestAns': 'same', 'ProbeNum': 'same', 'ProbeType': 'SameLocCued'}, {'CueType': 'Diagonal', 'TestLoc': 'cued', 'TestAns': 'same', 'ProbeNum': 'same', 'ProbeType': 'SameLocCued'}, {'CueType': 'Diagonal', 'TestLoc': 'cued', 'TestAns': 'same', 'ProbeNum': 'same', 'ProbeType': 'SameLocCued'}, {'CueType': 'Diagonal', 'TestLoc': 'cued', 'TestAns': 'same', 'ProbeNum': 'same', 'ProbeType': 'SameLocCued'}, {'CueType': 'Diagonal', 'TestLoc': 'cued', 'TestAns': 'same', 'ProbeNum': 'same', 'ProbeType': 'SameLocCued'}, {'CueType': 'Diagonal', 'TestLoc': 'cued', 'TestAns': 'same', 'ProbeNum': 'same', 'ProbeType': 'SameLocCued'}, {'CueType': 'Diagonal', 'TestLoc': 'cued', 'TestAns': 'same', 'ProbeNum': 'same', 'ProbeType': 'SameLocCued'}, {'CueType': 'Diagonal', 'TestLoc': 'cued', 'TestAns': 'same', 'ProbeNum': 'same', 'ProbeType': 'SameLocCued'}, {'CueType': 'Diagonal', 'TestLoc': 'cued', 'TestAns': 'same', 'ProbeNum': 'same', 'ProbeType': 'SameLocCued'}, {'CueType': 'Diagonal', 'TestLoc': 'cued', 'TestAns': 'same', 'ProbeNum': 'same', 'ProbeType': 'SameLocCued'}, {'CueType': 'Diagonal', 'TestLoc': 'cued', 'TestAns': 'same', 'ProbeNum': 'same', 'ProbeType': 'SameLocCued'}, {'CueType': 'Diagonal', 'TestLoc': 'cued', 'TestAns': 'same', 'ProbeNum': 'same', 'ProbeType': 'SameLocCued'}, {'CueType': 'Diagonal', 'TestLoc': 'cued', 'TestAns': 'same', 'ProbeNum': 'same', 'ProbeType': 'SameLocCued'}, {'CueType': 'Diagonal', 'TestLoc': 'uncued', 'TestAns': 'diff', 'ProbeNum': 'two', 'ProbeType': 'DiffLocCued'}, {'CueType': 'Diagonal', 'TestLoc': 'uncued', 'TestAns': 'diff', 'ProbeNum': 'two', 'ProbeType': 'DiffLocCued'}, {'CueType': 'Diagonal', 'TestLoc': 'uncued', 'TestAns': 'diff', 'ProbeNum': 'two', 'ProbeType': 'DiffLocCued'}, {'CueType': 'Diagonal', 'TestLoc': 'uncued', 'TestAns': 'diff', 'ProbeNum': 'two', 'ProbeType': 'DiffLocCued'}, {'CueType': 'Diagonal', 'TestLoc': 'uncued', 'TestAns': 'diff', 'ProbeNum': 'two', 'ProbeType': 'DiffLocCued'}, {'CueType': 'Diagonal', 'TestLoc': 'uncued', 'TestAns': 'diff', 'ProbeNum': 'two', 'ProbeType': 'DiffLocCued'}, {'CueType': 'Diagonal', 'TestLoc': 'uncued', 'TestAns': 'diff', 'ProbeNum': 'two', 'ProbeType': 'DiffLocUncued'}, {'CueType': 'Diagonal', 'TestLoc': 'uncued', 'TestAns': 'diff', 'ProbeNum': 'two', 'ProbeType': 'DiffLocUncued'}, {'CueType': 'Diagonal', 'TestLoc': 'uncued', 'TestAns': 'diff', 'ProbeNum': 'two', 'ProbeType': 'DiffLocUncued'}, {'CueType': 'Diagonal', 'TestLoc': 'uncued', 'TestAns': 'diff', 'ProbeNum': 'two', 'ProbeType': 'DiffLocUncued'}, {'CueType': 'Diagonal', 'TestLoc': 'uncued', 'TestAns': 'diff', 'ProbeNum': 'two', 'ProbeType': 'DiffLocUncued'}, {'CueType': 'Diagonal', 'TestLoc': 'uncued', 'TestAns': 'diff', 'ProbeNum': 'two', 'ProbeType': 'DiffLocUncued'}, {'CueType': 'Diagonal', 'TestLoc': 'uncued', 'TestAns': 'diff', 'ProbeNum': 'one', 'ProbeType': 'DiffLocCN'}, {'CueType': 'Diagonal', 'TestLoc': 'uncued', 'TestAns': 'diff', 'ProbeNum': 'one', 'ProbeType': 'DiffLocCN'}, {'CueType': 'Diagonal', 'TestLoc': 'uncued', 'TestAns': 'diff', 'ProbeNum': 'one', 'ProbeType': 'DiffLocCN'}, {'CueType': 'Diagonal', 'TestLoc': 'uncued', 'TestAns': 'diff', 'ProbeNum': 'one', 'ProbeType': 'DiffLocCN'}, {'CueType': 'Diagonal', 'TestLoc': 'uncued', 'TestAns': 'diff', 'ProbeNum': 'one', 'ProbeType': 'SameLocUN'}, {'CueType': 'Diagonal', 'TestLoc': 'uncued', 'TestAns': 'diff', 'ProbeNum': 'one', 'ProbeType': 'SameLocUN'}, {'CueType': 'Diagonal', 'TestLoc': 'uncued', 'TestAns': 'diff', 'ProbeNum': 'one', 'ProbeType': 'SameLocUN'}, {'CueType': 'Diagonal', 'TestLoc': 'uncued', 'TestAns': 'diff', 'ProbeNum': 'one', 'ProbeType': 'SameLocUN'}, {'CueType': 'Diagonal', 'TestLoc': 'uncued', 'TestAns': 'diff', 'ProbeNum': 'one', 'ProbeType': 'DiffLocUN'}, {'CueType': 'Diagonal', 'TestLoc': 'uncued', 'TestAns': 'diff', 'ProbeNum': 'one', 'ProbeType': 'DiffLocUN'}, {'CueType': 'Diagonal', 'TestLoc': 'uncued', 'TestAns': 'diff', 'ProbeNum': 'one', 'ProbeType': 'DiffLocUN'}, {'CueType': 'Diagonal', 'TestLoc': 'uncued', 'TestAns': 'diff', 'ProbeNum': 'one', 'ProbeType': 'DiffLocUN'}, {'CueType': 'Diagonal', 'TestLoc': 'uncued', 'TestAns': 'diff', 'ProbeNum': 'zero', 'ProbeType': 'NN'}, {'CueType': 'Diagonal', 'TestLoc': 'uncued', 'TestAns': 'diff', 'ProbeNum': 'zero', 'ProbeType': 'NN'}, {'CueType': 'Diagonal', 'TestLoc': 'uncued', 'TestAns': 'diff', 'ProbeNum': 'zero', 'ProbeType': 'NN'}, {'CueType': 'Diagonal', 'TestLoc': 'uncued', 'TestAns': 'diff', 'ProbeNum': 'zero', 'ProbeType': 'NN'}, {'CueType': 'Diagonal', 'TestLoc': 'uncued', 'TestAns': 'diff', 'ProbeNum': 'zero', 'ProbeType': 'NN'}, {'CueType': 'Diagonal', 'TestLoc': 'uncued', 'TestAns': 'diff', 'ProbeNum': 'zero', 'ProbeType': 'NN'}, {'CueType': 'Diagonal', 'TestLoc': 'uncued', 'TestAns': 'diff', 'ProbeNum': 'zero', 'ProbeType': 'NN'}, {'CueType': 'Diagonal', 'TestLoc': 'uncued', 'TestAns': 'diff', 'ProbeNum': 'zero', 'ProbeType': 'NN'}, {'CueType': 'Diagonal', 'TestLoc': 'uncued', 'TestAns': 'diff', 'ProbeNum': 'zero', 'ProbeType': 'NN'}, {'CueType': 'Diagonal', 'TestLoc': 'uncued', 'TestAns': 'diff', 'ProbeNum': 'zero', 'ProbeType': 'NN'}, {'CueType': 'Diagonal', 'TestLoc': 'uncued', 'TestAns': 'diff', 'ProbeNum': 'zero', 'ProbeType': 'NN'}, {'CueType': 'Diagonal', 'TestLoc': 'uncued', 'TestAns': 'diff', 'ProbeNum': 'zero', 'ProbeType': 'NN'}, {'CueType': 'Diagonal', 'TestLoc': 'uncued', 'TestAns': 'same', 'ProbeNum': 'same', 'ProbeType': 'SameLocUncued'}, {'CueType': 'Diagonal', 'TestLoc': 'uncued', 'TestAns': 'same', 'ProbeNum': 'same', 'ProbeType': 'SameLocUncued'}, {'CueType': 'Diagonal', 'TestLoc': 'uncued', 'TestAns': 'same', 'ProbeNum': 'same', 'ProbeType': 'SameLocUncued'}, {'CueType': 'Diagonal', 'TestLoc': 'uncued', 'TestAns': 'same', 'ProbeNum': 'same', 'ProbeType': 'SameLocUncued'}, {'CueType': 'Diagonal', 'TestLoc': 'uncued', 'TestAns': 'same', 'ProbeNum': 'same', 'ProbeType': 'SameLocUncued'}, {'CueType': 'Diagonal', 'TestLoc': 'uncued', 'TestAns': 'same', 'ProbeNum': 'same', 'ProbeType': 'SameLocUncued'}, {'CueType': 'Diagonal', 'TestLoc': 'uncued', 'TestAns': 'same', 'ProbeNum': 'same', 'ProbeType': 'SameLocUncued'}, {'CueType': 'Diagonal', 'TestLoc': 'uncued', 'TestAns': 'same', 'ProbeNum': 'same', 'ProbeType': 'SameLocUncued'}, {'CueType': 'Diagonal', 'TestLoc': 'uncued', 'TestAns': 'same', 'ProbeNum': 'same', 'ProbeType': 'SameLocUncued'}, {'CueType': 'Diagonal', 'TestLoc': 'uncued', 'TestAns': 'same', 'ProbeNum': 'same', 'ProbeType': 'SameLocUncued'}, {'CueType': 'Diagonal', 'TestLoc': 'uncued', 'TestAns': 'same', 'ProbeNum': 'same', 'ProbeType': 'SameLocUncued'}, {'CueType': 'Diagonal', 'TestLoc': 'uncued', 'TestAns': 'same', 'ProbeNum': 'same', 'ProbeType': 'SameLocUncued'}, {'CueType': 'Diagonal', 'TestLoc': 'uncued', 'TestAns': 'same', 'ProbeNum': 'same', 'ProbeType': 'SameLocUncued'}, {'CueType': 'Diagonal', 'TestLoc': 'uncued', 'TestAns': 'same', 'ProbeNum': 'same', 'ProbeType': 'SameLocUncued'}, {'CueType': 'Diagonal', 'TestLoc': 'uncued', 'TestAns': 'same', 'ProbeNum': 'same', 'ProbeType': 'SameLocUncued'}, {'CueType': 'Diagonal', 'TestLoc': 'uncued', 'TestAns': 'same', 'ProbeNum': 'same', 'ProbeType': 'SameLocUncued'}, {'CueType': 'Diagonal', 'TestLoc': 'uncued', 'TestAns': 'same', 'ProbeNum': 'same', 'ProbeType': 'SameLocUncued'}, {'CueType': 'Diagonal', 'TestLoc': 'uncued', 'TestAns': 'same', 'ProbeNum': 'same', 'ProbeType': 'SameLocUncued'}, {'CueType': 'Diagonal', 'TestLoc': 'uncued', 'TestAns': 'same', 'ProbeNum': 'same', 'ProbeType': 'SameLocUncued'}, {'CueType': 'Diagonal', 'TestLoc': 'uncued', 'TestAns': 'same', 'ProbeNum': 'same', 'ProbeType': 'SameLocUncued'}, {'CueType': 'Diagonal', 'TestLoc': 'uncued', 'TestAns': 'same', 'ProbeNum': 'same', 'ProbeType': 'SameLocUncued'}, {'CueType': 'Diagonal', 'TestLoc': 'uncued', 'TestAns': 'same', 'ProbeNum': 'same', 'ProbeType': 'SameLocUncued'}, {'CueType': 'Diagonal', 'TestLoc': 'uncued', 'TestAns': 'same', 'ProbeNum': 'same', 'ProbeType': 'SameLocUncued'}, {'CueType': 'Diagonal', 'TestLoc': 'uncued', 'TestAns': 'same', 'ProbeNum': 'same', 'ProbeType': 'SameLocUncued'}, {'CueType': 'Diagonal', 'TestLoc': 'uncued', 'TestAns': 'same', 'ProbeNum': 'same', 'ProbeType': 'SameLocUncued'}, {'CueType': 'Diagonal', 'TestLoc': 'uncued', 'TestAns': 'same', 'ProbeNum': 'same', 'ProbeType': 'SameLocUncued'}, {'CueType': 'Diagonal', 'TestLoc': 'uncued', 'TestAns': 'same', 'ProbeNum': 'same', 'ProbeType': 'SameLocUncued'}, {'CueType': 'Diagonal', 'TestLoc': 'uncued', 'TestAns': 'same', 'ProbeNum': 'same', 'ProbeType': 'SameLocUncued'}, {'CueType': 'Diagonal', 'TestLoc': 'uncued', 'TestAns': 'same', 'ProbeNum': 'same', 'ProbeType': 'SameLocUncued'}, {'CueType': 'Diagonal', 'TestLoc': 'uncued', 'TestAns': 'same', 'ProbeNum': 'same', 'ProbeType': 'SameLocUncued'}, {'CueType': 'Diagonal', 'TestLoc': 'uncued', 'TestAns': 'same', 'ProbeNum': 'same', 'ProbeType': 'SameLocUncued'}, {'CueType': 'Diagonal', 'TestLoc': 'uncued', 'TestAns': 'same', 'ProbeNum': 'same', 'ProbeType': 'SameLocUncued'}, {'CueType': 'Diagonal', 'TestLoc': 'uncued', 'TestAns': 'same', 'ProbeNum': 'same', 'ProbeType': 'SameLocUncued'}, {'CueType': 'Diagonal', 'TestLoc': 'uncued', 'TestAns': 'same', 'ProbeNum': 'same', 'ProbeType': 'SameLocUncued'}, {'CueType': 'Diagonal', 'TestLoc': 'uncued', 'TestAns': 'same', 'ProbeNum': 'same', 'ProbeType': 'SameLocUncued'}, {'CueType': 'Diagonal', 'TestLoc': 'uncued', 'TestAns': 'same', 'ProbeNum': 'same', 'ProbeType': 'SameLocUncued'}]" valType="str"/>
+      <Param name="conditionsFile" updates="None" val="MainTrialTable.xlsx" valType="file"/>
+      <Param name="endPoints" updates="None" val="[0, 1]" valType="num"/>
+      <Param name="isTrials" updates="None" val="True" valType="bool"/>
+      <Param name="loopType" updates="None" val="random" valType="str"/>
+      <Param name="nReps" updates="None" val="1" valType="num"/>
+      <Param name="name" updates="None" val="MainExp" valType="code"/>
+      <Param name="random seed" updates="None" val="" valType="code"/>
+    </LoopInitiator>
+    <Routine name="Main_MemoryArray"/>
+    <Routine name="Main_Cue"/>
+    <Routine name="Main_Test"/>
+    <Routine name="Main_TestFeedback"/>
+    <Routine name="Optional_break"/>
+    <LoopTerminator name="MainExp"/>
+  </Flow>
+</PsychoPy2experiment>
