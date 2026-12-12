@@ -70,6 +70,10 @@ human-AI memory benchmark.
 Bug reports, suggestions, and contributions are welcome
 through GitHub Issues and Pull Requests.
 
+## License
+
+See the LICENSE file for licensing information.
+
 ## Acknowledgments
 
 This research is supported by the Institute of Information
