@@ -18,25 +18,26 @@ This repository supports the development of an integrated memory benchmark syste
 
 The project investigates how humans organize, maintain, and retrieve information within spatial and temporal contexts, providing empirical foundations for the development of AI memory mechanisms inspired by human cognitive principles.
 
-The repository comprises three independent research modules, each containing behavioral experiment programs and corresponding data analysis scripts for investigating human memory, attention, and learning mechanisms.
+The repository provides behavioral experiment programs and data analysis scripts from previous and ongoing research relevant to human memory organization, spatiotemporal associations, and feature binding. These resources support the investigation of human memory mechanisms and inform the design of human-inspired AI memory benchmarks.
 
+
+## Research Scope
+- Spatiotemporal associations and event-based memory organization
+- Temporal relations and memory representations
+- Feature binding and misbinding under spatiotemporal overlap
+- Implicit learning of spatial and temporal regularities
+- Human memory-inspired AI benchmark design
 
 ## Main Features
-
-- Behavioral experiments on human memory and attention
-- Investigation of memory binding and relational structure
-- Assessment of spatial and temporal statistical learning
+- Behavioral experiment programs
 - Experimental stimulus presentation and response collection
-- Quantitative analysis of behavioral data
+- Experimental manipulation of spatial and temporal information
+- Behavioral data processing and statistical analysis
 
 ## Development Environment
-
 - Python
 - PsychoPy
 - R
-
-Experiment-specific dependencies and instructions are
-provided in the corresponding research modules.
 
 ## Getting Started
 
@@ -44,19 +45,15 @@ Clone the repository:
 
     git clone https://github.com/Yonsei-Cognition-Lab/IITP-Project.git
 
-Python and PsychoPy files are used to run behavioral
-experiments, and R scripts are used for data analysis.
+Python and PsychoPy scripts are used to run behavioral experiments, and R scripts are used for data analysis.
 
-Please refer to the documentation in each research module
-for experiment-specific requirements and instructions.
+Experiment-specific dependencies and input files may be required.
 
 ## Development Status
 
 This project is under active development.
 
-The current repository provides research software
-components for the development of an integrated
-human-AI memory benchmark.
+The current repository provides experimental and analytical resources relevant to the development of an integrated human-AI memory benchmark. Additional research modules and benchmark components will be incorporated as the project progresses.
 
 ## Contributions
 
@@ -68,12 +65,9 @@ through GitHub Issues and Pull Requests.
 See the LICENSE file for licensing information.
 
 ## Acknowledgments
+This repository is maintained as part of a research project supported by the Institute of Information & Communications Technology Planning & Evaluation (IITP).
 
-This research is supported by the Institute of Information
-& Communications Technology Planning & Evaluation (IITP).
-
-- Project: Development of AI Memory Mechanisms Based on
-  Human Cognitive Principles
+- Project: Development of AI memory mechanism that reflects human cognitive principles
 - Grant No.: RS-2026-25518317
 
 ## Development Team
