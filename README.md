@@ -14,19 +14,12 @@
 
 ## Overview
 
-This repository supports the development of an integrated
-memory benchmark system based on spatiotemporal event
-structure.
+This repository supports the development of an integrated memory benchmark system based on spatiotemporal event structure.
 
-The project investigates how humans organize, maintain,
-and retrieve information within spatial and temporal
-contexts, providing empirical foundations for the
-development of AI memory mechanisms inspired by human
-cognitive principles.
+The project investigates how humans organize, maintain, and retrieve information within spatial and temporal contexts, providing empirical foundations for the development of AI memory mechanisms inspired by human cognitive principles.
 
-The repository includes behavioral experiment programs
-and data analysis scripts for investigating human memory,
-attention, and learning mechanisms.
+The repository comprises three independent research modules, each containing behavioral experiment programs and corresponding data analysis scripts for investigating human memory, attention, and learning mechanisms.
+
 
 ## Main Features
 
